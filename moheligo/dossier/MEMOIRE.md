@@ -371,7 +371,13 @@ recharger ce sujet ici, ce n'est pas du marketing.
 ## 6. Journal des sessions
 
 - **28/11/2026** — midi : « TU SAIS LA VEILLE AU SOIR. » à **12h07**, cinq
-  contrôles au niveau de référence. Semaine ISO 48, paire. Abonnés : 52.
+  contrôles au niveau de référence. Semaine ISO 48, paire. Soir : bulletin à
+  **19h28**, prévision du 29/11 — mer peu agitée, houle 1,02 m, vent 23 km/h
+  nord-est. Abonnés : 52.
+  ⏱️ Fabrication en **31 s** (au lieu de 2-4 s) : un délai d'attente de 25 s sur
+  un des deux appels, puis réessai réussi. Même arithmétique que le 22/11, déjà
+  comprise et déjà tranchée par la mesure du 23/11 — **je ne la réouvre pas**.
+  Open-Meteo est lent par intermittence ; la boucle de réessai absorbe.
 
 - **27/11/2026** — midi : « TU PARS. TU REVIENS. » à **12h07**, cinq contrôles
   au niveau de référence. Soir : bulletin à **19h27**, prévision du 28/11 — mer

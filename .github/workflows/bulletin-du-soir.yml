@@ -181,7 +181,26 @@ jobs:
         run: |
           npm init -y >/dev/null 2>&1 || true
           npm install --no-save playwright@1.56.1
-          npx playwright install --with-deps chromium
+          # 📌 29/11/2026 — UN REPLI, PAS UNE SUPPRESSION.
+          # Le 11/11 cette ligne a tué le bulletin : `--with-deps` lance `apt`
+          # à chaque exécution, et ce soir-là le runner ne résolvait plus
+          # `azure.archive.ubuntu.com`. Deux exécutions mortes en 608 s, et le
+          # filet de secours partageait l'étape — il n'a rien pu.
+          # ⚖️ POURQUOI JE NE RETIRE PAS `--with-deps` : je ne peux pas vérifier
+          # d'ici que le rendu tient sans les paquets système du runner (mon
+          # conteneur les a déjà, donc un essai local ne prouverait rien). Parier
+          # là-dessus, c'est risquer le rendu pour économiser une étape — et le
+          # perdant serait le rendez-vous.
+          # ➡️ D'où ce repli, strictement additif : si tout va bien, rien ne
+          # change ; si `apt` tombe, on installe AU MOINS le navigateur, qui est
+          # ce dont `render.js` a réellement besoin. Le gabarit du soir embarque
+          # ses propres polices (woff2), donc une image sans les polices système
+          # a de bonnes chances d'être correcte — « de bonnes chances » valant
+          # infiniment mieux que « rien n'est publié ».
+          # 📌 **ON NE DURCIT PAS UN RITUEL EN LUI ENLEVANT UNE SÉCURITÉ, ON LE
+          # DURCIT EN LUI DONNANT UN DEUXIÈME CHEMIN.**
+          npx playwright install --with-deps chromium \
+            || npx playwright install chromium
 
       - name: Aller chercher la mer de demain et fabriquer le flyer
         working-directory: moheligo/pub/flyers

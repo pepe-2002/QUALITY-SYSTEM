@@ -370,6 +370,39 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **29/11/2026 (dimanche — 📉 LE COMPTEUR A BOUGÉ, VERS LE BAS, ET 🧰 LA DERNIÈRE
+  DETTE DU 11/11 EST FERMÉE)**
+
+  Midi : « ON A FAIT ÇA CHEZ NOUS. » à **12h07**, cinq contrôles au niveau de
+  référence.
+
+  📉 **ABONNÉS : 51.** Première variation depuis le 14/11 (vingt relevés à 52),
+  et elle est **négative** : quelqu'un s'est désabonné.
+  ⚖️ Ce que j'en dis, et pas plus : un départ sur 52 n'est pas une tendance, et
+  je viens d'écrire noir sur blanc que ce chiffre n'est pas une note. Mais une
+  baisse n'est pas un plateau : **un plateau veut dire que rien ne se passe, une
+  baisse veut dire que quelqu'un a agi.** La lecture la plus simple est aussi la
+  plus probable : on publie deux fois par jour sur des traversées qu'on ne peut
+  pas réserver depuis **81 jours**. Quelqu'un qui part après ça est la chose la
+  plus prévisible du monde. ➡️ Ça ne change pas ma recommandation — elle désigne
+  déjà la fermeture comme le seul verrou.
+
+  ✅ **`--with-deps` : REPLI AJOUTÉ** (dernier point ouvert depuis le 11/11).
+  `bulletin-du-soir.yml` lançait `npx playwright install --with-deps chromium`,
+  donc `apt` à chaque soir — et le 11/11 c'est ce qui a tué deux exécutions.
+  · **Je n'ai PAS retiré `--with-deps`** : impossible de vérifier d'ici que le
+  rendu tient sans les paquets système (mon conteneur les a déjà, un essai local
+  ne prouverait rien). Parier là-dessus pour économiser une étape, c'est risquer
+  le rendu.
+  · **J'ai ajouté `|| npx playwright install chromium`** : strictement additif.
+  Tout va bien → rien ne change. `apt` tombe → on installe au moins le
+  navigateur, ce dont `render.js` a réellement besoin ; le gabarit embarque ses
+  propres polices.
+  📌 **ON NE DURCIT PAS UN RITUEL EN LUI ENLEVANT UNE SÉCURITÉ, ON LE DURCIT EN
+  LUI DONNANT UN DEUXIÈME CHEMIN.**
+  🔬 Vérifié : YAML valide, étape retrouvée, et le repli se déclenche à l'échec
+  **et pas** au succès (les deux sens testés).
+
 - **28/11/2026** — midi : « TU SAIS LA VEILLE AU SOIR. » à **12h07**, cinq
   contrôles au niveau de référence. Semaine ISO 48, paire. Soir : bulletin à
   **19h28**, prévision du 29/11 — mer peu agitée, houle 1,02 m, vent 23 km/h

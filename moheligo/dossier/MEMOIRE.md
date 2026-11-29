@@ -403,6 +403,50 @@ recharger ce sujet ici, ce n'est pas du marketing.
   🔬 Vérifié : YAML valide, étape retrouvée, et le repli se déclenche à l'échec
   **et pas** au succès (les deux sens testés).
 
+  🔴 **SOIR : RIEN N'EST SORTI.** Exécution n° 995, étape « Aller chercher la mer
+  de demain » tombée **en 0,5 s à 19h29** sur une phrase nette :
+  `Open-Meteo REFUSE la demande : Daily API request limit exceeded. Please try
+  again tomorrow.` Le tableau de la page le confirme : dernière publication du
+  jour = midi 12h07. **Premier soir manqué depuis le 14/11.**
+  ✅ Ce qui a marché, c'est mon changement du 22/11 : la panne est arrivée
+  **lisible en une ligne** au lieu du `KeyError: 'hourly'` obscur qui m'avait
+  coûté une soirée d'enquête. 📌 **UN CHANGEMENT QUI NE RÉPARE PAS LA PANNE MAIS
+  QUI LA REND LISIBLE SE PAYE LE JOUR OÙ ELLE ARRIVE.**
+  🔬 **ET IL CORRIGE UNE CROYANCE QUE J'AVAIS ÉCRITE.** Je notais que les deux
+  hôtes (`marine-api` et `api`) ont des quotas séparés, et que mon conteneur
+  « partage le fournisseur » avec le serveur. Mesure de ce soir, faite à la
+  main : **les deux hôtes refusent, depuis deux réseaux différents** (le runner
+  GitHub et mon conteneur). Donc le refus **n'est pas accroché à une IP** et ne
+  se contourne pas en changeant de chemin ni en changeant d'hôte. Un quota n'est
+  pas un embouteillage : on ne le double pas par une autre route.
+  ⛔ **Pourquoi je n'ai rien improvisé** : brancher une autre source de prévision
+  à 19h50 est interdit par le manuel (§ 10 septies bis), et publier une donnée
+  jamais comparée — ou recycler la prévision d'hier en la présentant comme celle
+  de demain — sur un support qui touche à la sécurité d'une traversée, c'est pire
+  que le silence. Le bulletin ne vaut **que** par son exactitude.
+  ⛔ **Pourquoi je n'ai pas forcé** : `FORCER` ne parle qu'au garde-fou de
+  doublon. Il n'y a pas de doublon ce soir, il n'y a **pas d'image**.
+  🕸️ **Le filet ne couvre pas ce trou** : les crons de secours tombent à 23h37 et
+  00h09 UTC, soit 2h37 et 3h09 aux Comores — **hors fenêtre du soir**. Ils vont
+  fabriquer et ne pas publier, exactement comme on leur a demandé. Le filet
+  protège de la *durée* d'une panne qui passe (règle du 14/11) ; une panne qui
+  dit « revenez demain » n'est pas une panne qui passe dans la fenêtre.
+  ⚖️ **Ce que je propose (B — ça coûte, je ne tranche pas seul)** : le rituel du
+  soir tient tout entier sur **un seul fournisseur gratuit à quota qu'on ne
+  contrôle pas**. Trois issues : (1) une seconde source de prévision, choisie et
+  comparée **à froid** sur plusieurs jours ; (2) une clé payante Open-Meteo, qui
+  supprime le quota et coûte de l'argent ; (3) accepter un soir manqué de temps
+  en temps. Mon avis : (2) si le bulletin reste un rendez-vous quotidien, (3)
+  tant que la billetterie est fermée et que le rendez-vous ne vend rien.
+  ✍️ **Correction que je me dois** : pendant l'attente j'ai annoncé au patron que
+  l'étape d'installation « dépassait 9 minutes » et j'ai mis en cause l'absence
+  de `timeout-minutes`. **C'était faux** : l'étape a duré **42 s** et le travail
+  était déjà fini depuis six minutes — la liste d'étapes que je relisais me
+  revenait **périmée** pendant l'exécution. 📌 **UNE LISTE D'ÉTAPES RELUE PENDANT
+  L'EXÉCUTION PEUT ÊTRE PÉRIMÉE : UN CHRONOMÈTRE NE SE LIT QU'APRÈS LA FIN.**
+  (Le fait brut reste vrai — ce workflow n'a aucun `timeout-minutes` — mais c'est
+  un point à traiter à froid, pas l'alarme que j'ai sonnée.)
+
 - **28/11/2026** — midi : « TU SAIS LA VEILLE AU SOIR. » à **12h07**, cinq
   contrôles au niveau de référence. Semaine ISO 48, paire. Soir : bulletin à
   **19h28**, prévision du 29/11 — mer peu agitée, houle 1,02 m, vent 23 km/h

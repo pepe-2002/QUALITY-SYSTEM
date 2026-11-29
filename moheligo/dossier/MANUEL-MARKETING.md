@@ -653,6 +653,16 @@ réessais serrés dans la fenêtre **pour les pannes qui passent**, et une secon
 source **pour celles qui restent**. Ce ne sont pas deux versions de la même
 précaution.
 
+🔬 **Mesure du 29/11/2026 — la règle est plus dure que je ne l'avais écrite.**
+J'avais noté que les deux hôtes du fournisseur (`marine-api` et `api`) ont des
+quotas séparés, et que mon conteneur « partage le fournisseur » avec le serveur.
+Ce soir-là j'ai interrogé **les deux hôtes depuis les deux réseaux** (le runner
+GitHub et mon conteneur) : **quatre refus sur quatre**, même phrase, « revenez
+demain ». ➡️ Le refus n'est donc accroché **ni à une IP ni à un hôte**. 📌 **UN
+QUOTA N'EST PAS UN EMBOUTEILLAGE : ON NE LE DOUBLE PAS PAR UNE AUTRE ROUTE.** Un
+secours qui change de réseau ou d'hôte chez le même fournisseur ne compte pas
+comme un secours — seule une **autre source** compte.
+
 ⚠️ Corollaire, et c'est un interdit : **on ne branche pas une source de
 remplacement pendant la panne.** Une donnée jamais comparée, publiée sous
 pression sur un support qui touche à la sécurité d'une traversée, c'est la faute

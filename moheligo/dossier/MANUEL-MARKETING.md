@@ -663,6 +663,20 @@ QUOTA N'EST PAS UN EMBOUTEILLAGE : ON NE LE DOUBLE PAS PAR UNE AUTRE ROUTE.** Un
 secours qui change de réseau ou d'hôte chez le même fournisseur ne compte pas
 comme un secours — seule une **autre source** compte.
 
+🔁 **DÉNOUEMENT, ET IL CORRIGE MA CONCLUSION, PAS MA MESURE (30/11/2026).** Une
+heure après ces quatre refus, **le même chemin est passé** : le cron de 17h54
+UTC a eu sa prévision et le bulletin est sorti à **20h55 aux Comores**. Ma mesure
+était juste ; ce que j'en avais déduit — « aucun réessai n'est utile ce soir » —
+était faux. 📌 **« REVENEZ DEMAIN » EST UNE PHRASE DU FOURNISSEUR, PAS UNE
+MESURE : J'AI PRIS UN MESSAGE POUR UN VERDICT.** Et un refus constaté à un
+instant ne dit rien de l'heure suivante.
+➡️ **La règle pratique** : devant un refus de quota, on ne conclut jamais sur la
+soirée. On laisse les réessais tourner dans la fenêtre, et **on dit au patron ce
+qui est constaté à l'instant, pas ce qu'on en déduit pour les trois heures
+suivantes.** C'est aussi la deuxième confirmation de la règle du 14/11 : le filet
+ne répare pas la panne, il protège de sa durée — y compris quand la panne a l'air
+définitive.
+
 ⚠️ Corollaire, et c'est un interdit : **on ne branche pas une source de
 remplacement pendant la panne.** Une donnée jamais comparée, publiée sous
 pression sur un support qui touche à la sécurité d'une traversée, c'est la faute

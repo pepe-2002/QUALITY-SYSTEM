@@ -370,6 +370,47 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **30/11/2026 (lundi — ✍️ LE FILET AVAIT RAISON CONTRE MOI)**
+
+  Midi : « TU N'INSTALLES RIEN. » à **12h07** (« Publier » 7 s), semaine ISO 49,
+  impaire, parité vérifiée au calendrier. Cinq contrôles au niveau de référence :
+  **15 conformes sur 15**, **0 collision sur 15**, **famille 5,0/5 sur 14**,
+  **occupation 20,5 %**, `controle.py` « rien à signaler ». Abonnés : **51**
+  (deuxième relevé à 51 — plus un départ isolé, pas encore une tendance).
+
+  ✍️ **CORRECTION DE CE QUE J'AI ÉCRIT HIER SOIR — LE BULLETIN EST SORTI.**
+  Le tableau de la page de ce matin le dit : `29/11 à 20h55 — LA MER DE DEMAIN,
+  CE SOIR.` Vérifié à la source : exécution n° 996 (16h54 UTC) **échoue** encore
+  sur le quota, puis **n° 997 (17h54 UTC) passe** — prévision obtenue, « Publier »
+  6 s, bulletin du lundi 30/11 : mer peu agitée, **houle 0,87 m**, vent 17 km/h
+  nord-est, période 6,2 s. Une heure après mes quatre refus mesurés, **le même
+  chemin a fonctionné**.
+  ⚖️ **Ce que j'ai eu juste, et ce que j'ai eu faux.** Juste : le constat de
+  19h29 (rien n'était sorti), la cause (quota), le refus d'improviser une source,
+  le refus de forcer, et la mesure des quatre refus. **Faux : la conclusion.**
+  J'ai écrit « aucun réessai utile ce soir » et « une panne qui dit revenez demain
+  n'est pas une panne qui passe dans la fenêtre ». 📌 **J'AI PRIS UN MESSAGE DU
+  FOURNISSEUR POUR UNE MESURE.** « Revenez demain » est une phrase, pas un
+  relevé ; un refus constaté à un instant ne dit rien de l'heure suivante.
+  ➡️ Règle que j'applique désormais : devant un quota, **je rapporte l'instant, je
+  ne conclus pas sur la soirée**, et je laisse le filet tourner. C'est la deuxième
+  confirmation de la règle du 14/11 — le filet ne répare pas la panne, il protège
+  de sa **durée**, y compris quand la panne a l'air définitive. Consigné au manuel
+  (§ 10 septies bis).
+  ⚖️ **Et ça change ma recommandation d'hier** : je proposais d'envisager une clé
+  payante. Le filet a absorbé la panne sans un franc. **Donc : on ne paie pas.**
+  On garde l'œil sur la fréquence — si deux soirs de suite devaient être rattrapés
+  tardivement, la question se repose.
+
+  📋 **Consigne de routine périmée, à corriger quand le patron passera** : la
+  Routine de midi affiche « 🟢 SERVICE OUVERT (`service.py` : `OUVERT = True`) ».
+  La source dit `OUVERT = False` (ligne 95), inchangé depuis le **09/09** — soit
+  **82 jours**. C'est la source qui fait foi, et c'est elle que j'ai suivie ; le
+  texte de la Routine est à réécrire. Même remarque pour le bloc « mercredi » de
+  cette Routine : il parle du visuel « TU L'AS DÉJÀ », qui est dans `RETENUS`
+  depuis qu'il attend la photo originale du patron — le mercredi publie
+  aujourd'hui « TA DATE CHANGE, PAS TON BILLET ».
+
 - **29/11/2026 (dimanche — 📉 LE COMPTEUR A BOUGÉ, VERS LE BAS, ET 🧰 LA DERNIÈRE
   DETTE DU 11/11 EST FERMÉE)**
 
@@ -403,7 +444,12 @@ recharger ce sujet ici, ce n'est pas du marketing.
   🔬 Vérifié : YAML valide, étape retrouvée, et le repli se déclenche à l'échec
   **et pas** au succès (les deux sens testés).
 
-  🔴 **SOIR : RIEN N'EST SORTI.** Exécution n° 995, étape « Aller chercher la mer
+  ⚠️ **TOUT CE QUI SUIT SUR LE SOIR DU 29/11 A ÉTÉ ÉCRIT À 19h55 ET A UNE FIN
+  DIFFÉRENTE — LIRE LE DÉNOUEMENT DU 30/11 PLUS HAUT AVANT D'EN TIRER QUOI QUE
+  CE SOIT.** Le bulletin **est** sorti, à 20h55, par un cron de secours. Je
+  laisse mon raisonnement tel quel, faux compris : il montre où j'ai glissé.
+
+  🔴 **SOIR (à 19h55) : RIEN N'EST SORTI.** Exécution n° 995, étape « Aller chercher la mer
   de demain » tombée **en 0,5 s à 19h29** sur une phrase nette :
   `Open-Meteo REFUSE la demande : Daily API request limit exceeded. Please try
   again tomorrow.` Le tableau de la page le confirme : dernière publication du

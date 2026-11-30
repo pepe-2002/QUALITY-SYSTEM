@@ -684,6 +684,33 @@ qu'on paye plus tard et plus cher que le soir manqué. Le choix d'une seconde
 source se fait **à froid**, comparé plusieurs jours — et comme il coûte de
 l'argent, c'est du **B** (§ 12.2 ter).
 
+### 10 septies ter. ⏱️ UNE ATTENTE QUI NE BLOQUE PAS N'EST PAS UNE ATTENTE
+
+Règle ajoutée le **30/11/2026**, après **deux soirs de suite** où j'ai cru voir
+une machine lente alors que c'était ma façon de regarder qui était fausse.
+
+Le 29 au soir j'ai annoncé au patron qu'une étape « dépassait 9 minutes » et j'ai
+mis en cause un garde-temps manquant. L'étape avait duré **42 s**. J'ai d'abord
+accusé l'outil de me renvoyer un état périmé ; la vraie cause, mesurée le 30,
+est plus simple : **mes attentes tournaient en arrière-plan.** Elles ne me
+faisaient pas patienter une seconde. Je relisais donc l'état trois fois dans la
+même minute et je lisais l'absence de progrès comme un blocage. Preuve : horloge
+à 16h26:54 quand je croyais avoir attendu dix minutes.
+
+📌 **UNE ATTENTE QUI NE BLOQUE PAS N'EST PAS UNE ATTENTE, C'EST UNE ILLUSION DE
+PATIENCE** — et elle fabrique des fausses alertes, qui coûtent plus cher que le
+silence parce qu'elles envoient réparer ce qui n'est pas cassé.
+
+✅ **La bonne manière de surveiller une exécution** : une boucle qui interroge
+l'état à intervalle régulier et **qui s'arrête d'elle-même quand l'exécution est
+terminée**, pas une suite de coups d'œil. Elle rend une seule réponse —
+« terminé, succès, après 80 s » — et c'est celle-là qu'on peut citer.
+
+⚖️ **La leçon de fond, et elle dépasse les workflows** : avant d'accuser le
+système, vérifier **l'instrument**. Deux soirs de suite, le système allait bien
+et c'est ma mesure qui était fausse. 📌 **UNE ANOMALIE SE VÉRIFIE D'ABORD SUR SON
+INSTRUMENT DE MESURE, ENSUITE SUR LA MACHINE.**
+
 ## 11. Ce que ce manuel m'interdit
 
 Écrit noir sur blanc pour que je ne recommence pas :

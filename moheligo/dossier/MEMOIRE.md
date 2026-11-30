@@ -402,6 +402,29 @@ recharger ce sujet ici, ce n'est pas du marketing.
   On garde l'œil sur la fréquence — si deux soirs de suite devaient être rattrapés
   tardivement, la question se repose.
 
+  🌊 **Soir : bulletin à 19h27** (« Publier » 8 s, dans la fourchette), prévision
+  du **mardi 1er décembre — mer BELLE, houle 0,50 m, vent 6 km/h nord-ouest,
+  période 6,7 s**. C'est la mer la plus calme annoncée depuis que je tiens le
+  rendez-vous (record précédent : 0,77 m le 26/11). Vérifié au tableau de la
+  page, pas à la durée. Abonnés : 51.
+
+  🛠️ **ET J'AI TROUVÉ LA VRAIE CAUSE DE MA FAUSSE ALERTE D'HIER SOIR.** Hier
+  j'avais écrit « une liste d'étapes relue pendant l'exécution peut être
+  périmée ». **C'est faux, et c'est plus bête que ça** : je lançais mes attentes
+  (`sleep`) **en arrière-plan**, donc elles ne me faisaient pas attendre une
+  seconde — je relisais l'état trois fois de suite dans la même minute et je
+  prenais l'absence de progrès pour un blocage. Mesuré ce soir : horloge à
+  16h26:54 alors que je croyais avoir attendu dix minutes.
+  📌 **UNE ATTENTE QUI NE BLOQUE PAS N'EST PAS UNE ATTENTE : C'EST UNE ILLUSION
+  DE PATIENCE.** La bonne façon de surveiller une exécution, celle que j'ai
+  appliquée ce soir : **une boucle qui interroge l'état toutes les 20 s et qui
+  s'arrête d'elle-même quand l'exécution est terminée** — elle m'a rendu
+  « FIN: completed/success après 80 s », et la machine n'avait jamais traîné.
+  ⚖️ Donc la machine n'a rien eu de lent hier non plus : les 42 s de l'étape
+  Playwright étaient la normale, et mon alarme sur le `timeout-minutes` venait
+  entièrement de ma manière de regarder. **Deux soirs de suite, c'est mon
+  instrument de mesure qui était faux, pas le système.** Je le note comme tel.
+
   📋 **Consigne de routine périmée, à corriger quand le patron passera** : la
   Routine de midi affiche « 🟢 SERVICE OUVERT (`service.py` : `OUVERT = True`) ».
   La source dit `OUVERT = False` (ligne 95), inchangé depuis le **09/09** — soit
@@ -486,10 +509,11 @@ recharger ce sujet ici, ce n'est pas du marketing.
   tant que la billetterie est fermée et que le rendez-vous ne vend rien.
   ✍️ **Correction que je me dois** : pendant l'attente j'ai annoncé au patron que
   l'étape d'installation « dépassait 9 minutes » et j'ai mis en cause l'absence
-  de `timeout-minutes`. **C'était faux** : l'étape a duré **42 s** et le travail
-  était déjà fini depuis six minutes — la liste d'étapes que je relisais me
-  revenait **périmée** pendant l'exécution. 📌 **UNE LISTE D'ÉTAPES RELUE PENDANT
-  L'EXÉCUTION PEUT ÊTRE PÉRIMÉE : UN CHRONOMÈTRE NE SE LIT QU'APRÈS LA FIN.**
+  de `timeout-minutes`. **C'était faux** : l'étape a duré **42 s**.
+  ⚠️ J'ai d'abord mis ça sur le compte d'une « liste d'étapes périmée ».
+  **Mauvais diagnostic, corrigé le 30/11 au soir** : mes attentes tournaient en
+  arrière-plan et ne me faisaient donc pas attendre du tout — voir l'entrée du
+  30/11 et la règle « une attente qui ne bloque pas n'est pas une attente ».
   (Le fait brut reste vrai — ce workflow n'a aucun `timeout-minutes` — mais c'est
   un point à traiter à froid, pas l'alarme que j'ai sonnée.)
 

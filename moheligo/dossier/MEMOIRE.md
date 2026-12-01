@@ -370,6 +370,18 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **01/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h07**
+  (« Publier » 8 s), semaine ISO 49, impaire, parité vérifiée au calendrier.
+  Cinq contrôles au niveau de référence : 15 conformes sur 15, 0 collision sur
+  15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à signaler.
+  Abonnés : **51** (troisième relevé à 51 — le départ du 29/11 ne s'est pas
+  répété, ce n'est donc pas une hémorragie).
+  ⏱️ Surveillance faite avec la boucle qui s'arrête à la fin (règle du 30/11,
+  manuel § 10 septies ter) : « terminé, succès, après 60 s ». Rien à commenter
+  sur la machine — c'est exactement ce que doit donner un rituel qui marche.
+  🔒 Service toujours fermé (`OUVERT = False`) : **83 jours**, toujours sans
+  raison donnée. La mention de fermeture part bien sur chaque publication.
+
 - **30/11/2026 (lundi — ✍️ LE FILET AVAIT RAISON CONTRE MOI)**
 
   Midi : « TU N'INSTALLES RIEN. » à **12h07** (« Publier » 7 s), semaine ISO 49,

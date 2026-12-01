@@ -382,6 +382,28 @@ recharger ce sujet ici, ce n'est pas du marketing.
   🔒 Service toujours fermé (`OUVERT = False`) : **83 jours**, toujours sans
   raison donnée. La mention de fermeture part bien sur chaque publication.
 
+  🌊 **Soir : bulletin à 19h28**, prévision du **mercredi 2 décembre — mer BELLE,
+  houle 0,42 m, vent 9 km/h sud-ouest, période 8,9 s**. **Nouveau record de
+  calme**, deux soirs de suite (0,50 m hier, 0,77 m le 26/11). Vérifié au tableau
+  de la page.
+  📏 **« Publier » a duré 4 s — nouveau plancher, et ça règle la question de la
+  durée.** La consigne annonce 6-9 s pour une publication et ~3 s pour un refus
+  de doublon ; la bande réellement observée va maintenant de **4 à 10 s**, donc
+  elle **chevauche** celle d'un refus. 📌 **LA DURÉE NE DISTINGUE PLUS UNE
+  PUBLICATION D'UN REFUS : CE N'EST PLUS UN INDICATEUR FAIBLE, C'EST UN
+  INDICATEUR INUTILISABLE POUR CETTE QUESTION.** Seul le tableau de la page se
+  lit. Consigné au manuel.
+  ✅ **Vérification faite d'avance pour demain (mercredi)** : la Routine de midi
+  exige de regénérer tout visuel qui affiche une date. Le visuel du mercredi est
+  « TA DATE CHANGE, PAS TON BILLET » (`flyer52-ta-date-fb.html`) — j'ai cherché :
+  **il n'affiche aucune date.** La seule date du fichier est sa date de création,
+  en commentaire ligne 1, explicitement annotée « Sans date ». **Donc rien à
+  regénérer demain.** Le bloc « mercredi » de la Routine ne vise que « TU L'AS
+  DÉJÀ », qui est dans `RETENUS` en attente de la photo originale du patron.
+  📌 Je l'écris pour ne pas refaire la recherche, et pour ne pas non plus
+  supposer que « pas de date » tombe du ciel : **c'est vérifié dans le fichier,
+  pas déduit du nom du visuel.**
+
 - **30/11/2026 (lundi — ✍️ LE FILET AVAIT RAISON CONTRE MOI)**
 
   Midi : « TU N'INSTALLES RIEN. » à **12h07** (« Publier » 7 s), semaine ISO 49,

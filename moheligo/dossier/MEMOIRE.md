@@ -370,6 +370,16 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **02/12/2026 (mercredi)** — midi : « TA DATE CHANGE, PAS TON BILLET. » à
+  **12h07** (« Publier » 6 s), semaine ISO 49, impaire. Cinq contrôles au niveau
+  de référence : 15/15 conformes, 0 collision sur 15, famille 5,0/5 sur 14,
+  occupation 20,5 %, `controle.py` rien à signaler. Abonnés : **51**
+  (quatrième relevé de suite).
+  ✅ **Rien à regénérer**, comme vérifié la veille dans le fichier : le visuel du
+  mercredi n'affiche aucune date. La consigne « mercredi » de la Routine vise
+  « TU L'AS DÉJÀ », toujours dans `RETENUS`.
+  🔒 Service fermé : **84 jours**.
+
 - **01/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h07**
   (« Publier » 8 s), semaine ISO 49, impaire, parité vérifiée au calendrier.
   Cinq contrôles au niveau de référence : 15 conformes sur 15, 0 collision sur

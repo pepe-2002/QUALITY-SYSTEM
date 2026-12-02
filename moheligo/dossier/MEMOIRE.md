@@ -379,6 +379,11 @@ recharger ce sujet ici, ce n'est pas du marketing.
   mercredi n'affiche aucune date. La consigne « mercredi » de la Routine vise
   « TU L'AS DÉJÀ », toujours dans `RETENUS`.
   🔒 Service fermé : **84 jours**.
+  🌊 **Soir : bulletin à 19h27** (« Publier » 6 s), prévision du **jeudi
+  3 décembre — mer peu agitée, houle 0,73 m, vent 12 km/h est, période 9,7 s**.
+  La houle remonte un peu après deux jours de mer belle (0,42 m hier), mais la
+  période s'allonge : houle longue, donc mer confortable malgré le chiffre.
+  Vérifié au tableau de la page. Abonnés : 51.
 
 - **01/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h07**
   (« Publier » 8 s), semaine ISO 49, impaire, parité vérifiée au calendrier.

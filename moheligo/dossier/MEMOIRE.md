@@ -375,6 +375,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
   20,5 %, `controle.py` rien à signaler. Abonnés : **51** (cinquième relevé).
   🔒 Service fermé : **85 jours**.
+  🌊 **Soir : bulletin à 19h27** (« Publier » 5 s), prévision du **vendredi
+  4 décembre — mer peu agitée, houle 0,77 m, vent 23 km/h nord-est, période
+  8,1 s**. Le vent double par rapport à hier (12 → 23 km/h) : la série de mer
+  belle se termine, l'alizé de nord-est reprend. Vérifié au tableau de la page.
 
 - **02/12/2026 (mercredi)** — midi : « TA DATE CHANGE, PAS TON BILLET. » à
   **12h07** (« Publier » 6 s), semaine ISO 49, impaire. Cinq contrôles au niveau

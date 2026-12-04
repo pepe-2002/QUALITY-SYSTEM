@@ -375,6 +375,11 @@ recharger ce sujet ici, ce n'est pas du marketing.
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
   20,5 %, `controle.py` rien à signaler. Abonnés : **51** (sixième relevé).
   🔒 Service fermé : **86 jours**.
+  🌊 **Soir : bulletin à 19h27** (« Publier » 10 s — le haut de la bande
+  mesurée, 4 à 10 s), prévision du **samedi 5 décembre — mer peu agitée, houle
+  0,75 m, vent 22 km/h nord-est, période 7,0 s**. L'alizé s'installe : deuxième
+  jour à plus de 20 km/h, et la période se raccourcit (8,1 → 7,0 s), donc une
+  mer plus hachée que la houle seule ne le laisse croire. Vérifié au tableau.
 
 - **03/12/2026 (jeudi)** — midi : « TU N'ES QU'À UNE TRAVERSÉE. » à **12h07**
   (« Publier » 5 s), semaine ISO 49, impaire. Cinq contrôles au niveau de

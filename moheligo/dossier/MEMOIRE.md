@@ -370,6 +370,12 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **04/12/2026 (vendredi)** — midi : « TU PARS. TU REVIENS. » à **12h06**
+  (« Publier » 5 s), semaine ISO 49, impaire. Cinq contrôles au niveau de
+  référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
+  20,5 %, `controle.py` rien à signaler. Abonnés : **51** (sixième relevé).
+  🔒 Service fermé : **86 jours**.
+
 - **03/12/2026 (jeudi)** — midi : « TU N'ES QU'À UNE TRAVERSÉE. » à **12h07**
   (« Publier » 5 s), semaine ISO 49, impaire. Cinq contrôles au niveau de
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation

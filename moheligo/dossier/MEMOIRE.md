@@ -376,6 +376,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à signaler.
   Abonnés : **51** (septième relevé).
   🔒 Service fermé : **87 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 6 s), prévision du **dimanche
+  6 décembre — mer peu agitée, houle 0,65 m, vent 11 km/h nord, période 6,2 s**.
+  L'alizé retombe de moitié (22 → 11 km/h) et bascule au nord : la mer se calme
+  à nouveau. Vérifié au tableau de la page.
 
 - **04/12/2026 (vendredi)** — midi : « TU PARS. TU REVIENS. » à **12h06**
   (« Publier » 5 s), semaine ISO 49, impaire. Cinq contrôles au niveau de

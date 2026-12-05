@@ -370,6 +370,13 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **05/12/2026 (samedi)** — midi : « ON NE VISITE PAS MOHÉLI. ON Y REVIENT. » à
+  **12h06** (« Publier » 8 s), semaine ISO 49, impaire, parité vérifiée au
+  calendrier. Cinq contrôles au niveau de référence : 15/15, 0 collision sur 15,
+  famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à signaler.
+  Abonnés : **51** (septième relevé).
+  🔒 Service fermé : **87 jours**.
+
 - **04/12/2026 (vendredi)** — midi : « TU PARS. TU REVIENS. » à **12h06**
   (« Publier » 5 s), semaine ISO 49, impaire. Cinq contrôles au niveau de
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation

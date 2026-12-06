@@ -394,6 +394,12 @@ recharger ce sujet ici, ce n'est pas du marketing.
   prochaine sont à toi : **rouvrir** (ou dire pourquoi c'est fermé) et **donner les
   trois chiffres** (demandés depuis le 18/08, soit 110 jours).
   🔒 Service fermé : **88 jours**.
+  🌊 **Soir : bulletin à 19h27** (« Publier » 10 s), prévision du **lundi
+  7 décembre — mer peu agitée, houle 0,68 m, vent 8 km/h sud-est, période
+  12,7 s**. **Période la plus longue jamais relevée** (record précédent 9,7 s le
+  2/12) : une houle d'aussi longue période avec 8 km/h de vent, c'est une mer
+  lisse qui respire lentement — la meilleure matinée de traversée de la semaine.
+  Vérifié au tableau de la page.
 
 - **05/12/2026 (samedi)** — midi : « ON NE VISITE PAS MOHÉLI. ON Y REVIENT. » à
   **12h06** (« Publier » 8 s), semaine ISO 49, impaire, parité vérifiée au

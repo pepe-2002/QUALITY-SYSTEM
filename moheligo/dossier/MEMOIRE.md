@@ -370,6 +370,31 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **06/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
+
+  Midi : « ON A FAIT ÇA CHEZ NOUS. » à **12h06** (« Publier » 5 s), semaine ISO
+  49, impaire. Cinq contrôles au niveau de référence : 15/15, 0 collision sur 15,
+  famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à signaler.
+
+  📊 **LE POINT DE LA SEMAINE, LU DANS LE RAPPORT :**
+  · **15 publications en 7 jours** — 14 rendez-vous tenus (7 midis + 7 soirs) plus
+    le rattrapage du 29/11 à 20h55. **Aucun trou.**
+  · **Abonnés : 51**, **huitième relevé identique** (51 depuis le 29/11). Le départ
+    unique de dimanche dernier ne s'est pas répété : plateau, pas hémorragie.
+  · **Un seul incident sur la semaine** : le quota Open-Meteo du 29/11 au soir,
+    absorbé par le filet (sorti à 20h55). Tout le reste est passé du premier coup.
+  · **Mer de la semaine** : deux records de calme (0,42 m le 2, 0,50 m le 1er),
+    puis deux jours d'alizé à plus de 20 km/h, et retour au calme pour demain.
+  ⚖️ **Ce que j'en conclus, sans broder** : la machine est stable et le rendez-vous
+  est acquis — ce n'est plus là qu'est le problème. **Le problème, c'est que
+  88 jours de publications régulières n'ont produit ni réservation mesurable ni
+  abonné supplémentaire, parce qu'elles pointent vers une billetterie fermée.**
+  Je ne propose pas de nouveau visuel, de nouveau rythme ni de budget : ils
+  n'adresseraient pas le verrou. Les deux choses qui débloqueraient la semaine
+  prochaine sont à toi : **rouvrir** (ou dire pourquoi c'est fermé) et **donner les
+  trois chiffres** (demandés depuis le 18/08, soit 110 jours).
+  🔒 Service fermé : **88 jours**.
+
 - **05/12/2026 (samedi)** — midi : « ON NE VISITE PAS MOHÉLI. ON Y REVIENT. » à
   **12h06** (« Publier » 8 s), semaine ISO 49, impaire, parité vérifiée au
   calendrier. Cinq contrôles au niveau de référence : 15/15, 0 collision sur 15,

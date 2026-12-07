@@ -370,6 +370,19 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **07/12/2026 (lundi)** — midi : « TU N'INSTALLES RIEN. » à **12h07**
+  (« Publier » 6 s). **Semaine ISO 50, PAIRE** : la rotation de quinzaine
+  bascule — jeudi « ON CONNAÎT CETTE MER », samedi « TU SAIS LA VEILLE AU SOIR ».
+  Parité vérifiée au calendrier, jamais supposée. Cinq contrôles au niveau de
+  référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
+  20,5 %, `controle.py` rien à signaler.
+  📈 **ABONNÉS : 52.** Première hausse depuis la baisse du 29/11 — le compteur
+  revient à son niveau d'avant. ⚖️ Ce que j'en dis, et pas plus : ça annule le
+  départ de la semaine dernière, ça ne démontre rien. Un retour à 52 après huit
+  jours à 51, c'est **un plateau qui a eu un creux**, pas une croissance. La
+  règle du 25/11 tient : ce chiffre est un relevé, pas une note.
+  🔒 Service fermé : **89 jours**.
+
 - **06/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
 
   Midi : « ON A FAIT ÇA CHEZ NOUS. » à **12h06** (« Publier » 5 s), semaine ISO

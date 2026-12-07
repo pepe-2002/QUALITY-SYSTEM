@@ -382,6 +382,16 @@ recharger ce sujet ici, ce n'est pas du marketing.
   jours à 51, c'est **un plateau qui a eu un creux**, pas une croissance. La
   règle du 25/11 tient : ce chiffre est un relevé, pas une note.
   🔒 Service fermé : **89 jours**.
+  🌊 **Soir : bulletin à 19h27** (« Publier » 6 s), prévision du **mardi
+  8 décembre — mer AGITÉE, houle 1,40 m, vent 9 km/h sud, période 13,4 s**.
+  ⚠️ **Première mer « agitée » depuis le 12/11.** Et la combinaison est
+  inhabituelle : **1,40 m de houle avec seulement 9 km/h de vent**, à une période
+  de **13,4 s** (nouveau record, après 12,7 s hier). Ce n'est pas une mer levée
+  par le vent local — c'est une **houle longue venue de loin**, du sud. Elle roule
+  au lieu de hacher, mais 1,40 m reste 1,40 m pour une vedette : le mot
+  « agitée » est le bon, et le bulletin l'écrit tel quel.
+  📌 Je le note parce que c'est exactement le cas où la tentation serait
+  d'arrondir vers le rassurant : **le bulletin sert à prévenir, pas à vendre.**
 
 - **06/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
 

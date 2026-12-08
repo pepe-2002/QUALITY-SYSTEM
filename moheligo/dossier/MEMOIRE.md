@@ -370,6 +370,12 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **08/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h06**
+  (« Publier » 8 s), semaine ISO 50, paire. Cinq contrôles au niveau de
+  référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
+  20,5 %, `controle.py` rien à signaler. Abonnés : **52**.
+  🔒 Service fermé : **90 jours** — trois mois pleins.
+
 - **07/12/2026 (lundi)** — midi : « TU N'INSTALLES RIEN. » à **12h07**
   (« Publier » 6 s). **Semaine ISO 50, PAIRE** : la rotation de quinzaine
   bascule — jeudi « ON CONNAÎT CETTE MER », samedi « TU SAIS LA VEILLE AU SOIR ».

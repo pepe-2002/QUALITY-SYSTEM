@@ -689,6 +689,29 @@ qu'on paye plus tard et plus cher que le soir manqué. Le choix d'une seconde
 source se fait **à froid**, comparé plusieurs jours — et comme il coûte de
 l'argent, c'est du **B** (§ 12.2 ter).
 
+### 10 septies quater. 🐌 UNE LENTEUR N'EST PAS UN ÉCHEC — C'EST UNE PANNE QUI RÉUSSIT
+
+Mesure du **08/12/2026**. Le bulletin du soir est sorti **7 minutes en retard** :
+l'étape qui installe le navigateur a pris **8 min 12 s** au lieu de 30-40 s, parce
+que le miroir de paquets répondait à 30-104 s par fichier. **Aucune erreur** —
+tout a « réussi ».
+
+📌 **UN REPLI (`|| autre chose`) SE DÉCLENCHE SUR UN CODE DE SORTIE, DONC SUR UN
+ÉCHEC. IL NE PROTÈGE DE RIEN CONTRE UNE ÉTAPE QUI TRAÎNE.** Le repli ajouté le
+29/11 couvre l'`apt` qui tombe ; il ne couvre pas l'`apt` qui met huit minutes.
+Ce sont deux pannes différentes avec la même cause.
+
+➡️ **Les deux seules vraies réponses à une lenteur** : (1) **ne plus dépendre**
+de l'étape lente — et ça se démontre par une comparaison, pas par une intuition
+(§ 10 septies, la règle du 11/11 : on ne retire pas une sécurité au jugé) ;
+(2) **borner le temps** de l'étape, pour transformer la lenteur en échec que le
+repli sait traiter. Un garde-temps n'est pas une précaution cosmétique : c'est ce
+qui rend une lenteur **visible et traitable**.
+
+⚠️ Et dans le rapport au patron : une sortie en retard **se dit**, avec la durée
+et la cause, même quand le rendez-vous est tenu. Un retard caché devient une
+panne surprise le jour où il dépasse la fenêtre.
+
 ### 10 septies ter. ⏱️ UNE ATTENTE QUI NE BLOQUE PAS N'EST PAS UNE ATTENTE
 
 Règle ajoutée le **30/11/2026**, après **deux soirs de suite** où j'ai cru voir

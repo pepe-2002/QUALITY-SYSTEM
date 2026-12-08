@@ -375,6 +375,37 @@ recharger ce sujet ici, ce n'est pas du marketing.
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
   20,5 %, `controle.py` rien à signaler. Abonnés : **52**.
   🔒 Service fermé : **90 jours** — trois mois pleins.
+  🌊 **Soir : bulletin à 19h34** (« Publier » 6 s), prévision du **mercredi
+  9 décembre — mer agitée, houle 1,38 m, vent 10 km/h sud-est, période 10,4 s**.
+  Deuxième jour de houle longue du sud ; elle baisse à peine (1,40 → 1,38 m) et
+  sa période se raccourcit (13,4 → 10,4 s), donc une mer un peu moins douce.
+
+  ⏱️ **ET LE BULLETIN EST SORTI 7 MINUTES EN RETARD — MESURÉ, PAS SUPPOSÉ.**
+  L'exécution a duré **9 min** au lieu de 1 à 2. Cause trouvée dans le journal :
+  l'étape « Installer Playwright et Chromium » a pris **8 min 12 s** au lieu de
+  30-40 s, parce qu'`apt` téléchargeait les paquets de polices depuis le miroir
+  Ubuntu d'AWS à **30 à 104 s par paquet**, avec des `Ign:` qui l'ont forcé à
+  retomber sur `archive.ubuntu.com`. **Aucune erreur** : apt a réussi, lentement.
+  ⚖️ **Ce que ça révèle, et c'est l'autre face du 11/11.** Mon repli du 29/11
+  (`|| npx playwright install chromium`) protège contre un `apt` qui **échoue**.
+  Il ne protège de rien contre un `apt` qui **traîne** : un `||` ne se déclenche
+  pas sur la lenteur. 📌 **UN REPLI SE DÉCLENCHE SUR UN ÉCHEC ; UNE LENTEUR N'EST
+  PAS UN ÉCHEC, C'EST UNE PANNE QUI RÉUSSIT.**
+  ✅ Rien de perdu ce soir : 19h34 reste largement dans la fenêtre (jusqu'à 23h).
+  Mais le rituel du soir télécharge **21,5 Mo de polices système chaque soir**
+  alors que `render.js` n'en a probablement pas besoin — le gabarit embarque les
+  siennes. Le 29/11 j'ai refusé de retirer `--with-deps` parce que je ne pouvais
+  pas le **vérifier**. Cette mesure ne me donne pas la preuve, elle me donne une
+  **raison de la chercher**.
+  ➡️ **À faire à froid, hors rituel** (c'est du code, donc dans mon périmètre,
+  mais ça touche un rituel : je vérifie avant de pousser) : lancer une exécution
+  d'essai qui installe Chromium **sans** `--with-deps`, fabriquer le flyer du
+  soir, et **comparer l'image produite à celle d'une exécution normale**. Si les
+  deux sont identiques, `--with-deps` part et le soir ne dépend plus d'`apt`. Si
+  elles diffèrent, on garde tout et on sait enfin pourquoi.
+  📌 Je l'écris ici parce que c'est précisément la dette que je m'étais interdit
+  de fermer « au jugé » : **on ne retire pas une sécurité sur une intuition, on
+  la retire sur une comparaison.**
 
 - **07/12/2026 (lundi)** — midi : « TU N'INSTALLES RIEN. » à **12h07**
   (« Publier » 6 s). **Semaine ISO 50, PAIRE** : la rotation de quinzaine

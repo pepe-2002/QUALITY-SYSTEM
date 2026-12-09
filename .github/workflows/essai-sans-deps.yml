@@ -1,0 +1,175 @@
+# 🔬 ESSAI — LE FLYER DU SOIR TIENT-IL SANS LES PAQUETS SYSTÈME ?
+#
+# ⚠️ CE TUYAU NE PUBLIE RIEN. Il ne lit aucun secret Facebook, il n'écrit sur
+#    aucune branche. Il fabrique deux images et il les compare. C'est tout.
+#
+# POURQUOI IL EXISTE
+# ------------------
+# `bulletin-du-soir.yml` lance `npx playwright install --with-deps chromium`,
+# donc `apt` à chaque soir, pour ~21,5 Mo de paquets de polices système.
+# · Le 11/11/2026, `apt` est TOMBÉ : deux exécutions mortes, bulletin manqué.
+#   Réponse du 29/11 : un repli `|| npx playwright install chromium`.
+# · Le 08/12/2026, `apt` a RÉUSSI MAIS LENTEMENT : 8 min 12 s pour cette seule
+#   étape (30 à 104 s par paquet, plus des `Ign:` qui l'ont fait retomber sur
+#   un autre miroir). Le bulletin est sorti à 19h34 au lieu de 19h27.
+#   📌 Un repli se déclenche sur un ÉCHEC. Une lenteur n'est pas un échec :
+#      c'est une panne qui réussit, et aucun `||` ne la rattrape.
+#
+# LA QUESTION QUE CET ESSAI TRANCHE
+# ---------------------------------
+# Le 29/11 j'ai refusé de retirer `--with-deps` pour une raison honnête : je ne
+# pouvais pas VÉRIFIER que le rendu tient sans les paquets système (mon
+# conteneur les a déjà, un essai local ne prouve donc rien). Cet essai fait la
+# vérification à l'endroit où elle a du sens : sur le runner, dans l'ordre.
+#
+#   A. Chromium installé SANS `--with-deps`  →  flyer rendu      → essai-A.png
+#   B. puis les paquets système installés    →  flyer re-rendu   → essai-B.png
+#   C. comparaison pixel par pixel des deux images
+#
+# COMMENT LIRE LE RÉSULTAT
+# ------------------------
+# · A a échoué           → `--with-deps` est INDISPENSABLE. On ne touche à rien.
+# · A ≠ B                → le rendu change sans les paquets. On ne touche à rien.
+# · A == B, pixel pour   → le rendu ne dépend PAS des paquets système. On peut
+#   pixel                  alors retirer `--with-deps` du rituel du soir, qui ne
+#                          dépendra plus d'`apt` du tout.
+#
+# 📌 **ON NE RETIRE PAS UNE SÉCURITÉ SUR UNE INTUITION, ON LA RETIRE SUR UNE
+#    COMPARAISON.** Les deux images sont gardées en pièces jointes de
+#    l'exécution : la prochaine session peut les regarder sans refaire l'essai.
+
+name: Essai — le flyer du soir sans les paquets système
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comparer:
+    # Même système que le rituel du soir, et pour la même raison (voir le
+    # commentaire du 24/10 dans `bulletin-du-soir.yml` : « latest » n'est pas
+    # une version). Un essai sur un autre système ne prouverait rien.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Installer Playwright, et Chromium SANS les paquets système
+        run: |
+          npm init -y >/dev/null 2>&1 || true
+          npm install --no-save playwright@1.56.1
+          # Volontairement sans `--with-deps` : c'est tout l'objet de l'essai.
+          npx playwright install chromium
+
+      - name: Chercher la mer une seule fois (les deux rendus doivent partir
+              des mêmes chiffres)
+        working-directory: moheligo/pub/flyers
+        run: |
+          python3 bulletin.py
+          cat bulletin.json
+
+      - name: A — rendre le flyer SANS les paquets système
+        id: rendu_a
+        continue-on-error: true
+        working-directory: moheligo/pub/flyers
+        run: |
+          node render.js flyer8-soir-fb.html essai-A.png 1080 1350 2
+          ls -la essai-A.png
+
+      - name: Installer MAINTENANT les paquets système
+        run: npx playwright install --with-deps chromium
+
+      - name: B — rendre le même flyer AVEC les paquets système
+        id: rendu_b
+        continue-on-error: true
+        working-directory: moheligo/pub/flyers
+        run: |
+          node render.js flyer8-soir-fb.html essai-B.png 1080 1350 2
+          ls -la essai-B.png
+
+      - name: C — comparer les deux images, pixel par pixel
+        working-directory: moheligo/pub/flyers
+        env:
+          ETAT_A: ${{ steps.rendu_a.outcome }}
+          ETAT_B: ${{ steps.rendu_b.outcome }}
+        run: |
+          echo "Rendu A (sans paquets) : $ETAT_A"
+          echo "Rendu B (avec paquets) : $ETAT_B"
+          python3 - <<'PY'
+          import os, sys
+          from PIL import Image, ImageChops
+
+          a_ok = os.environ.get('ETAT_A') == 'success'
+          b_ok = os.environ.get('ETAT_B') == 'success'
+
+          print('=' * 62)
+          if not b_ok:
+              print("❓ INDÉCIS — le rendu AVEC les paquets a lui aussi échoué.")
+              print("   L'essai ne dit rien sur `--with-deps` : la panne est")
+              print("   ailleurs. NE RIEN CHANGER au rituel du soir.")
+              sys.exit(0)
+          if not a_ok:
+              print("🔴 VERDICT : `--with-deps` EST INDISPENSABLE.")
+              print("   Sans les paquets système, le rendu échoue.")
+              print("   ➡️ NE PAS retirer `--with-deps` de bulletin-du-soir.yml.")
+              sys.exit(0)
+
+          a = Image.open('essai-A.png').convert('RGB')
+          b = Image.open('essai-B.png').convert('RGB')
+          if a.size != b.size:
+              print("🔴 VERDICT : tailles différentes — %s vs %s." % (a.size, b.size))
+              print("   ➡️ NE PAS retirer `--with-deps`.")
+              sys.exit(0)
+
+          diff = ImageChops.difference(a, b)
+          boite = diff.getbbox()
+          if boite is None:
+              print("🟢 VERDICT : LES DEUX IMAGES SONT IDENTIQUES, PIXEL POUR PIXEL.")
+              print("   Le rendu du soir ne dépend donc PAS des paquets système ;")
+              print("   le gabarit embarque bien ses propres polices.")
+              print("   ➡️ `--with-deps` peut être retiré de bulletin-du-soir.yml :")
+              print("      le rituel du soir ne dépendra plus d'`apt` du tout.")
+              sys.exit(0)
+
+          # Différence : on la chiffre au lieu de la raconter.
+          # On passe par les histogrammes du maximum des trois canaux : exact
+          # au pixel près, et sans `getdata()`, qui disparaît de Pillow 14.
+          r, v, b_ = diff.split()
+          maxi = ImageChops.lighter(ImageChops.lighter(r, v), b_)
+          hist = maxi.histogram()
+          total = sum(hist)
+          differents = sum(hist[1:])
+          pire = max(i for i, n in enumerate(hist) if n)
+          print("🟠 VERDICT : LES DEUX IMAGES DIFFÈRENT.")
+          print("   · zone touchée       : %s" % (boite,))
+          print("   · pixels différents  : %d sur %d (%.4f %%)"
+                % (differents, total, 100.0 * differents / total))
+          print("   · écart maximum      : %d sur 255" % pire)
+          print("   ➡️ NE PAS retirer `--with-deps` : le rendu change sans les")
+          print("      paquets. Regarder les deux images en pièces jointes pour")
+          print("      savoir CE QUI change (polices de repli, le plus probable).")
+          PY
+          echo '=============================================================='
+
+      - name: Garder les deux images pour pouvoir les regarder
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: essai-sans-deps
+          path: |
+            moheligo/pub/flyers/essai-A.png
+            moheligo/pub/flyers/essai-B.png
+            moheligo/pub/flyers/bulletin.json
+          if-no-files-found: warn

@@ -181,26 +181,44 @@ jobs:
         run: |
           npm init -y >/dev/null 2>&1 || true
           npm install --no-save playwright@1.56.1
-          # 📌 29/11/2026 — UN REPLI, PAS UNE SUPPRESSION.
-          # Le 11/11 cette ligne a tué le bulletin : `--with-deps` lance `apt`
-          # à chaque exécution, et ce soir-là le runner ne résolvait plus
-          # `azure.archive.ubuntu.com`. Deux exécutions mortes en 608 s, et le
-          # filet de secours partageait l'étape — il n'a rien pu.
-          # ⚖️ POURQUOI JE NE RETIRE PAS `--with-deps` : je ne peux pas vérifier
-          # d'ici que le rendu tient sans les paquets système du runner (mon
-          # conteneur les a déjà, donc un essai local ne prouverait rien). Parier
-          # là-dessus, c'est risquer le rendu pour économiser une étape — et le
-          # perdant serait le rendez-vous.
-          # ➡️ D'où ce repli, strictement additif : si tout va bien, rien ne
-          # change ; si `apt` tombe, on installe AU MOINS le navigateur, qui est
-          # ce dont `render.js` a réellement besoin. Le gabarit du soir embarque
-          # ses propres polices (woff2), donc une image sans les polices système
-          # a de bonnes chances d'être correcte — « de bonnes chances » valant
-          # infiniment mieux que « rien n'est publié ».
-          # 📌 **ON NE DURCIT PAS UN RITUEL EN LUI ENLEVANT UNE SÉCURITÉ, ON LE
-          # DURCIT EN LUI DONNANT UN DEUXIÈME CHEMIN.**
-          npx playwright install --with-deps chromium \
-            || npx playwright install chromium
+          # 🟢 09/12/2026 — `--with-deps` EST PARTI, ET CETTE FOIS C'EST MESURÉ.
+          #
+          # L'HISTOIRE EN TROIS DATES :
+          # · 11/11 — `apt` TOMBE (plus de résolution de `azure.archive.ubuntu.com`) :
+          #   deux exécutions mortes en 608 s, bulletin manqué.
+          # · 29/11 — j'ajoute un repli `|| npx playwright install chromium`, et je
+          #   refuse de retirer `--with-deps`, pour une raison honnête : je ne
+          #   pouvais pas VÉRIFIER que le rendu tient sans les paquets système.
+          # · 08/12 — `apt` RÉUSSIT, mais en 8 min 12 s (30 à 104 s par paquet) :
+          #   bulletin sorti à 19h34 au lieu de 19h27. 📌 Un repli se déclenche sur
+          #   un échec ; **une lenteur n'est pas un échec, c'est une panne qui
+          #   réussit**, et aucun `||` ne la rattrape.
+          #
+          # L'ESSAI QUI TRANCHE (`essai-sans-deps.yml`, exécution du 09/12) :
+          # même runner, mêmes chiffres, deux rendus du MÊME gabarit — l'un sans
+          # les paquets, l'autre après les avoir installés.
+          # ➡️ **IMAGES IDENTIQUES, PIXEL POUR PIXEL.**
+          #
+          # ET LE MÉCANISME EXPLIQUE LE RÉSULTAT, ce qui vaut mieux qu'une
+          # coïncidence : les 25 bibliothèques dont Chromium a besoin
+          # (libnss3, libcairo2, libgbm1, libatk…) sont **déjà dans l'image du
+          # runner** — `apt` les déclare « already the newest version ». Ce que
+          # `--with-deps` installait vraiment, ce sont 9 paquets de polices pour
+          # **d'autres écritures** : japonais, chinois, thaï, Unifont, FreeFont et
+          # des polices X11 cyrilliques. Pour un flyer en français dont le gabarit
+          # embarque ses propres woff2, elles ne servent à rien. Les émojis ne
+          # bougent pas non plus : `fonts-noto-color-emoji` est déjà dans l'image.
+          #
+          # ⚠️ RISQUE RÉSIDUEL, à connaître : si un jour le gabarit du soir
+          # utilise une police **système** (ou un caractère hors de ses woff2),
+          # le rendu pourra changer sans que personne ne le voie.
+          # 👉 La parade est écrite et elle reste dans le dépôt : relancer
+          # `essai-sans-deps.yml` à la main après toute retouche du gabarit.
+          #
+          # 📌 **ON NE RETIRE PAS UNE SÉCURITÉ SUR UNE INTUITION, ON LA RETIRE SUR
+          #    UNE COMPARAISON.** Et ici on ne perd pas un chemin, on en perd une
+          #    dépendance : le soir ne dépend plus d'`apt` du tout.
+          npx playwright install chromium
 
       - name: Aller chercher la mer de demain et fabriquer le flyer
         working-directory: moheligo/pub/flyers

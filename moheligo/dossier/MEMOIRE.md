@@ -370,6 +370,52 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **09/12/2026 (mercredi — 🟢 LA DETTE DU 11/11 EST FERMÉE POUR DE BON, PAR UNE
+  MESURE ET PAS PAR UN PARI)**
+
+  Midi : « TA DATE CHANGE, PAS TON BILLET. » à **12h06** (« Publier » 5 s),
+  semaine ISO 50, paire. Cinq contrôles au niveau de référence : 15/15, 0
+  collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien
+  à signaler. Abonnés : **52**. Rien à regénérer (le visuel du mercredi
+  n'affiche pas de date, vérifié le 01/12 dans son fichier).
+
+  🔬 **L'ESSAI ANNONCÉ HIER A ÉTÉ FAIT, ET IL EST VERT.**
+  Nouveau tuyau `essai-sans-deps.yml` : déclenchement **manuel seulement**, pas
+  un secret Facebook, aucune publication, aucune écriture de branche. Il rend
+  **deux fois le même gabarit du soir** sur le même runner et à partir des mêmes
+  chiffres — une fois Chromium installé **sans** `--with-deps`, une fois après
+  avoir installé les paquets — puis **compare les deux images pixel par pixel**.
+  Les cinq branches de sa logique de verdict ont été testées **en local avant le
+  push** (A échoue / B échoue / identiques / différentes / tailles différentes),
+  parce qu'un déroulement vérifié sur une seule branche n'est pas vérifié
+  (leçon du 22/11).
+  ➡️ **Résultat : les deux images sont IDENTIQUES, pixel pour pixel.**
+
+  🧠 **ET LE MÉCANISME EXPLIQUE LE RÉSULTAT** — ce qui vaut infiniment mieux
+  qu'une coïncidence. En relisant le journal d'hier : les **25 bibliothèques**
+  dont Chromium a besoin (`libnss3`, `libcairo2`, `libgbm1`, `libatk`…) sont
+  **déjà dans l'image du runner** — `apt` les déclare « already the newest
+  version ». Ce que `--with-deps` installait réellement, ce sont **9 paquets de
+  polices pour d'autres écritures** : japonais, chinois, thaï, Unifont,
+  FreeFont, polices X11 cyrilliques. Pour un flyer **en français** dont le
+  gabarit embarque ses propres woff2, elles ne servent à rien. Les émojis non
+  plus ne bougent pas : `fonts-noto-color-emoji` est déjà dans l'image.
+  📌 **Autrement dit, les 8 minutes d'hier soir achetaient du japonais et du
+  thaï pour une affiche en français.**
+
+  ✅ **DONC `--with-deps` EST RETIRÉ de `bulletin-du-soir.yml`.** Le rituel du
+  soir ne dépend plus d'`apt` du tout — il ne reste que le téléchargement de
+  Chromium depuis le CDN Playwright, qui était de toute façon obligatoire dans
+  les deux cas. **On ne perd pas un chemin, on perd une dépendance.**
+  ⚠️ **Risque résiduel, écrit dans le tuyau** : si un jour le gabarit du soir
+  utilise une police **système**, ou un caractère hors de ses woff2, le rendu
+  pourra changer sans que personne ne le voie. La parade reste dans le dépôt :
+  **relancer `essai-sans-deps.yml` à la main après toute retouche du gabarit.**
+  📌 **ON NE RETIRE PAS UNE SÉCURITÉ SUR UNE INTUITION, ON LA RETIRE SUR UNE
+  COMPARAISON** — et on garde l'instrument de comparaison à côté.
+  🔎 À surveiller ce soir : première exécution du bulletin sans `apt`. L'étape
+  d'installation devrait tomber de 30-40 s (ou 8 min) à ~10 s.
+
 - **08/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h06**
   (« Publier » 8 s), semaine ISO 50, paire. Cinq contrôles au niveau de
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation

@@ -413,8 +413,35 @@ recharger ce sujet ici, ce n'est pas du marketing.
   **relancer `essai-sans-deps.yml` à la main après toute retouche du gabarit.**
   📌 **ON NE RETIRE PAS UNE SÉCURITÉ SUR UNE INTUITION, ON LA RETIRE SUR UNE
   COMPARAISON** — et on garde l'instrument de comparaison à côté.
-  🔎 À surveiller ce soir : première exécution du bulletin sans `apt`. L'étape
-  d'installation devrait tomber de 30-40 s (ou 8 min) à ~10 s.
+  📏 **MESURE DU SOIR — LE RETRAIT TIENT.** Première exécution du bulletin sans
+  `apt` : l'étape « Installer Playwright et Chromium » est passée à **10 s**
+  (mesurée **deux fois**, 10 s et 10 s), contre 30-40 s les bons soirs et
+  **8 min 12 s** hier. Le flyer a été fabriqué normalement (5 s), la répétition
+  à blanc est sortie correcte. **La prédiction était juste et le rendu n'a pas
+  bougé.**
+
+  🔴 **MAIS LE BULLETIN A ÉCHOUÉ AU PREMIER ESSAI — ET PAS À CAUSE DE ÇA.**
+  L'étape « Publier sur la page Facebook » est tombée en 2 s sur :
+  `curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)`
+  — **exactement l'erreur du 24/11**, côté Facebook, après que tout le reste
+  (navigateur, prévision, fabrication, vérification de la page) a réussi.
+  ⚖️ **La tentation à écarter était réelle** : le premier échec du rituel du
+  soir tombe le soir même où je viens de modifier ce rituel. J'ai donc regardé
+  **laquelle** des étapes tombait avant de conclure quoi que ce soit — l'étape 6
+  (la mienne) est verte en 10 s, l'étape 13 (Facebook) est rouge.
+  📌 **UNE PANNE QUI ARRIVE LE JOUR D'UN CHANGEMENT N'EST PAS FORCÉMENT CAUSÉE
+  PAR LUI : ON LIT QUELLE ÉTAPE TOMBE AVANT DE S'ACCUSER OU DE SE DÉFENDRE.**
+  ✅ **Réessai sans `FORCER`** (précédent du 24/11 : on laisse le garde-fou
+  anti-doublon décider) → **bulletin publié à 19h28**, prévision du **jeudi
+  10 décembre — mer peu agitée, houle 1,04 m, vent 8 km/h sud-est, période
+  9,2 s**. Le tableau de la page ne montre **qu'une seule** publication du soir
+  aujourd'hui : pas de doublon.
+  📋 Deuxième occurrence de cette erreur HTTP/2 (24/11, puis 09/12) : ce n'est
+  plus un accident isolé, c'est un **aléa récurrent du côté Facebook**, et la
+  parade connue — un réessai sans forcer — a marché les deux fois. Rien à
+  réparer chez nous pour l'instant ; si la fréquence monte, le réessai mérite
+  d'être automatisé dans le tuyau plutôt que fait à la main.
+  Abonnés : 52.
 
 - **08/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h06**
   (« Publier » 8 s), semaine ISO 50, paire. Cinq contrôles au niveau de

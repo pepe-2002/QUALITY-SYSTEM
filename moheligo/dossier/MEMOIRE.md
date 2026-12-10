@@ -376,6 +376,14 @@ recharger ce sujet ici, ce n'est pas du marketing.
   15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %,
   `controle.py` rien à signaler. Abonnés : **52**.
   🔒 Service fermé : **91 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 7 s), prévision du **vendredi
+  11 décembre — mer peu agitée, houle 0,84 m, vent 9 km/h sud, période 9,1 s**.
+  La houle longue du sud s'épuise doucement (1,40 → 1,38 → 1,04 → 0,84 m), vent
+  faible : retour vers une mer confortable.
+  📏 **Étape d'installation : 10 s** — troisième mesure de suite depuis le
+  retrait de `--with-deps` (10, 10, 10 s). Le gain est stable, pas un coup de
+  chance. Et pas de récidive de l'erreur HTTP/2 d'hier : publication du premier
+  coup.
 
 - **09/12/2026 (mercredi — 🟢 LA DETTE DU 11/11 EST FERMÉE POUR DE BON, PAR UNE
   MESURE ET PAS PAR UN PARI)**

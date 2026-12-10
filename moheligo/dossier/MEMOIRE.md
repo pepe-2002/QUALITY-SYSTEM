@@ -370,6 +370,13 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **10/12/2026 (jeudi)** — midi : « ON CONNAÎT CETTE MER. » à **12h06**
+  (« Publier » 7 s), semaine ISO 50, paire — c'est bien le visuel de quinzaine
+  paire, parité vérifiée au calendrier. Cinq contrôles au niveau de référence :
+  15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %,
+  `controle.py` rien à signaler. Abonnés : **52**.
+  🔒 Service fermé : **91 jours**.
+
 - **09/12/2026 (mercredi — 🟢 LA DETTE DU 11/11 EST FERMÉE POUR DE BON, PAR UNE
   MESURE ET PAS PAR UN PARI)**
 

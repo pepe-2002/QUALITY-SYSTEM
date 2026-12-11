@@ -122,3 +122,4 @@
 2026-12-09 16:25 UTC — battement du soir
 2026-12-09 16:27 UTC — battement du soir (réessai, échec HTTP/2 côté Facebook)
 2026-12-10 16:25 UTC — battement du soir
+2026-12-11 16:25 UTC — battement du soir

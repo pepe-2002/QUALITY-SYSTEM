@@ -375,6 +375,18 @@ recharger ce sujet ici, ce n'est pas du marketing.
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
   20,5 %, `controle.py` rien à signaler. Abonnés : **52**.
   🔒 Service fermé : **92 jours**.
+  🟠 **SOIR, CONSTAT DE 19h30 (entrée à compléter)** : le bulletin **n'est pas
+  sorti au battement**. Étape « Aller chercher la mer » tombée en 0,5 s sur
+  `Open-Meteo REFUSE la demande : Daily API request limit exceeded` — **même
+  refus de quota que le 29/11**. Le reste du tuyau est sain : installation 11 s,
+  navigateur en place. Tableau de la page : dernière publication = midi 12h06.
+  ⚖️ **Et j'applique la leçon du 30/11 au lieu de la réapprendre** : le 29/11
+  j'avais conclu « aucun réessai utile ce soir » sur la foi du mot « demain »
+  dans le message du fournisseur — et le bulletin était sorti une heure plus
+  tard par un cron de secours. 📌 **« REVENEZ DEMAIN » EST UNE PHRASE DU
+  FOURNISSEUR, PAS UNE MESURE.** Donc : je dis ce qui est constaté à l'instant,
+  je ne conclus pas sur la soirée, je laisse les crons de secours tourner dans
+  la fenêtre (19h45-23h00) et **je reviens vérifier**.
 
 - **10/12/2026 (jeudi)** — midi : « ON CONNAÎT CETTE MER. » à **12h06**
   (« Publier » 7 s), semaine ISO 50, paire — c'est bien le visuel de quinzaine

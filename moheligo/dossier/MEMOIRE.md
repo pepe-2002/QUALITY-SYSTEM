@@ -429,6 +429,17 @@ recharger ce sujet ici, ce n'est pas du marketing.
   est à toi (B). Je ne la pose pas aujourd'hui : d'abord mesurer si la patience
   suffit.
 
+  🌊 **Soir : bulletin à 19h26** (installation 11 s, prévision 5 s, « Publier »
+  7 s), prévision du **dimanche 13 décembre — mer peu agitée, houle 0,70 m, vent
+  9 km/h nord-ouest, période 10,6 s**. Vérifié au tableau de la page.
+  ⚠️ **Et je note ce que ce soir NE prouve pas** : le fournisseur a répondu du
+  premier coup, donc **la patience n'a pas été exercée en vrai**. Elle est
+  vérifiée hors ligne sur sept branches, pas encore sur le terrain. Le jour où
+  un refus de quota tombera, la ligne à chercher dans le journal est
+  « Open-Meteo refuse pour quota (« … ») — nouvelle tentative dans 8 min. »
+  📌 **UN CORRECTIF POSÉ N'EST PAS UN CORRECTIF ÉPROUVÉ : TANT QUE LA PANNE NE
+  S'EST PAS REPRÉSENTÉE, ON DIT « EN PLACE », PAS « RÉGLÉ ».**
+
 - **11/12/2026 (vendredi)** — midi : « TU PARS. TU REVIENS. » à **12h06**
   (« Publier » 7 s), semaine ISO 50, paire. Cinq contrôles au niveau de
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation

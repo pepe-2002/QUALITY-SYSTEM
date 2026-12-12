@@ -370,6 +370,65 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **12/12/2026 (samedi — ⏳ LA PATIENCE PASSE DU FILET DANS LE PROGRAMME)**
+
+  Midi : « TU SAIS LA VEILLE AU SOIR. » à **12h07** (« Publier » 6 s), semaine
+  ISO 50, paire. Cinq contrôles au niveau de référence : 15/15, 0 collision sur
+  15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à signaler.
+  Abonnés : **52**. 🔒 Service fermé : **93 jours**.
+
+  🔴 **D'ABORD, LA CLÔTURE D'HIER SOIR : LE BULLETIN DU 11/12 N'EST JAMAIS
+  SORTI.** Vérifié au tableau de la page ce matin — on passe de `11/12 à 12h06`
+  à `12/12 à 12h07`, **le trou se voit sur la page**. Ma vérification programmée
+  d'hier soir n'a pas pu se lancer (le processus de session a redémarré avant
+  l'autorisation), donc personne n'a redemandé. **Deuxième soir manqué depuis le
+  03/09**, après le 24/10.
+  🔎 **Et j'ai regardé pourquoi le filet n'a rien pu faire** : entre 16h45 et
+  20h00 UTC — toute la fenêtre du soir — **aucun `cron` n'est tombé**. Le seul
+  passage de la soirée est mon battement de 16h25. Les crons suivants sont
+  arrivés à 1h28, 2h30, 3h24 du matin : **bridés, à juste titre**.
+  📌 **LE FILET NE PROTÈGE QUE S'IL TOMBE DANS LA FENÊTRE, ET L'HORLOGE DE
+  GITHUB NE LE GARANTIT PAS** (déjà mesuré le 28/08 : 8 h 43 de retard). Le
+  29/11 un cron à 20h55 nous a sauvés ; **c'était de la chance, pas un
+  mécanisme.**
+
+  ✅ **DONC J'AI DÉPLACÉ LA PATIENCE LÀ OÙ ELLE EST SÛRE : DANS `bulletin.py`.**
+  Le 22/11 j'avais écrit dans ce même fichier « on ne réessaie PAS un refus de
+  quota : quatre essais de plus ne font que confirmer le non en 112 s ».
+  **C'était juste sur 112 secondes, et faux sur la soirée** — le 29/11 le même
+  chemin passait 65 minutes plus tard.
+  📌 **UN QUOTA N'EST PAS UNE PANNE, C'EST UN « PAS MAINTENANT » : ON NE
+  RÉESSAIE PAS PLUS VITE, ON RÉESSAIE PLUS LONGTEMPS.**
+  Ce que fait le code maintenant :
+  · un refus de quota → **attente de 8 min puis nouvelle demande**, jusqu'à
+    **80 min** de patience au total, et **jamais après 19h30 UTC** (22h30 aux
+    Comores) pour ne pas publier la nuit (leçon du 28/08) ;
+  · un refus qui **n'est pas** un quota (paramètre invalide…) → sortie
+    immédiate, inchangé : réessayer ne le fera pas changer d'avis ;
+  · ⚠️ et l'attente de quota **ne consomme pas** les 4 essais prévus pour les
+    coupures réseau — les deux compteurs sont séparés, sinon la patience serait
+    rognée à quatre tentatives.
+  🔬 **Sept branches testées hors ligne avant de pousser** (JSON valide / refus
+  non-quota / quota puis succès / quota sans fin / quota trop tard / réseau
+  coupé 4× / quota ×3 **puis** réseau ×4 pour vérifier la séparation des
+  compteurs) : **7 sur 7**. Un déroulement vérifié sur une seule branche n'est
+  pas vérifié (leçon du 22/11).
+
+  ⏱️ **ET J'APPLIQUE MA PROPRE RÈGLE DU 08/12 À MOI-MÊME** : `timeout-minutes:
+  100` sur le travail du soir. Sans borne, le défaut de GitHub est de **6 h** :
+  un blocage durerait jusqu'à 1h du matin sans que personne ne l'apprenne. 100
+  min = les 80 min de patience plus la marge du reste.
+
+  ⚖️ **CE QUE ÇA CHANGE À MA RECOMMANDATION DU 30/11 — je la révise.** J'avais
+  écrit « le filet a absorbé la panne sans un franc, donc on ne paie pas ». Hier
+  soir le filet **n'a pas absorbé**. Deux épuisements de quota en 13 jours
+  (29/11, 11/12), et nous ne contrôlons pas qui partage cette adresse.
+  ➡️ La patience dans le programme est la réponse **gratuite** et je l'ai faite.
+  Si malgré elle un soir est encore manqué, alors la question d'une **seconde
+  source** ou d'une **clé payante** redevient ouverte — et elle coûte, donc elle
+  est à toi (B). Je ne la pose pas aujourd'hui : d'abord mesurer si la patience
+  suffit.
+
 - **11/12/2026 (vendredi)** — midi : « TU PARS. TU REVIENS. » à **12h06**
   (« Publier » 7 s), semaine ISO 50, paire. Cinq contrôles au niveau de
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
@@ -387,6 +446,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   FOURNISSEUR, PAS UNE MESURE.** Donc : je dis ce qui est constaté à l'instant,
   je ne conclus pas sur la soirée, je laisse les crons de secours tourner dans
   la fenêtre (19h45-23h00) et **je reviens vérifier**.
+  ❌ **DÉNOUEMENT (vérifié le 12/12 au matin) : RIEN N'EST SORTI DE LA SOIRÉE.**
+  Aucun cron n'est tombé dans la fenêtre ; ma vérification programmée n'a pas pu
+  se lancer. **Soir manqué** — voir l'entrée du 12/12 pour la cause complète et
+  la correction apportée.
 
 - **10/12/2026 (jeudi)** — midi : « ON CONNAÎT CETTE MER. » à **12h06**
   (« Publier » 7 s), semaine ISO 50, paire — c'est bien le visuel de quinzaine

@@ -65,10 +65,42 @@ LABELS = ['BELLE', 'PEU AGITÉE', 'AGITÉE', 'FORTE', 'TRÈS FORTE']
 ROSE = ['nord', 'nord-est', 'est', 'sud-est', 'sud', 'sud-ouest', 'ouest', 'nord-ouest']
 
 
+# ⏳ PATIENCE DEVANT UN QUOTA — ajouté le 12/12/2026, voir `api()`.
+# Un refus de quota n'est pas une panne : c'est un « pas maintenant ». Mesuré le
+# 29/11, il s'est libéré en ~65 min. D'où une patience d'environ 80 minutes…
+PATIENCE_QUOTA = 80 * 60          # …au total, tous appels confondus
+PAUSE_QUOTA = 8 * 60              # …par palier, soit une dizaine de tentatives
+# …mais JAMAIS au-delà de 19h30 UTC = 22h30 aux Comores. Un bulletin de la nuit
+# est nuisible (leçon du 28/08 : celui de 3h38 avait occupé la place du jour).
+LIMITE_UTC = 19 * 3600 + 30 * 60
+_DEPART = time.monotonic()
+
+
+def _refus_de_quota(raison):
+    """Le fournisseur dit-il « pas maintenant » (quota) ou « non » (erreur) ?"""
+    r = (raison or '').lower()
+    return any(m in r for m in ('limit', 'quota', 'too many', 'try again'))
+
+
+def _encore_le_temps():
+    """Reste-t-il du budget de patience, et sommes-nous avant 22h30 locales ?"""
+    if time.monotonic() - _DEPART >= PATIENCE_QUOTA:
+        return False, 'budget de patience épuisé (%d min)' % (PATIENCE_QUOTA // 60)
+    h = datetime.now(timezone.utc)
+    if h.hour * 3600 + h.minute * 60 + h.second >= LIMITE_UTC:
+        return False, 'il est trop tard aux Comores pour un bulletin du soir'
+    return True, ''
+
+
 def api(url, essais=4):
     """Open-Meteo passe par le proxy de session : prévoir les coupures TLS."""
     dernier = ''
-    for n in range(essais):
+    # ⚠️ `n` ne compte QUE les échecs de transport (coupure TLS, réponse vide,
+    # JSON illisible). Une attente de quota n'est pas un essai perdu : sinon la
+    # patience de 80 min serait rognée à quatre tentatives, et le compteur
+    # prévu pour les coupures réseau servirait à deux choses à la fois.
+    n = 0
+    while n < essais:
         cmd = ['curl', '-sS', '--max-time', '25']
         if os.path.isfile(CACERT):
             cmd += ['--cacert', CACERT]
@@ -90,16 +122,45 @@ def api(url, essais=4):
                 # jamais dite.
                 # 📌 **UN PROGRAMME QUI NE LIT PAS LE REFUS QU'ON LUI RÉPOND
                 # FAIT PASSER UNE RÉPONSE CLAIRE POUR UNE PANNE OBSCURE.**
-                # ⚖️ Et on ne réessaie PAS un refus de quota : quatre essais de
-                # plus ne font que confirmer le non, en 112 s. On sort tout de
-                # suite, avec la phrase du fournisseur.
+                #
+                # ⏳ 12/12/2026 — ET ON DISTINGUE MAINTENANT DEUX REFUS.
+                # Le 22/11 j'écrivais ici : « on ne réessaie PAS un refus de
+                # quota, quatre essais de plus ne font que confirmer le non en
+                # 112 s ». C'était juste sur 112 s, et faux sur la journée :
+                # · 29/11 — refus à 19h29, puis **le même chemin passe à 20h55**
+                #   (65 min plus tard) : le bulletin est sorti par un cron.
+                # · 11/12 — refus à 19h26, et cette fois **aucun cron de secours
+                #   n'est tombé dans la fenêtre** (le suivant à 4h28 du matin,
+                #   donc bridé, à juste titre). **Soir manqué.**
+                # ➡️ Les deux soirs, le fournisseur se serait probablement
+                # libéré ; ce qui a manqué le 11/12, c'est quelqu'un pour
+                # redemander. On ne peut pas compter sur l'horloge de GitHub,
+                # qui livre ses `cron` quand elle veut : **la patience doit être
+                # dans le programme, pas dans le filet.**
+                # 📌 **UN QUOTA N'EST PAS UNE PANNE, C'EST UN « PAS
+                # MAINTENANT » : ON NE RÉESSAIE PAS PLUS VITE, ON RÉESSAIE PLUS
+                # LONGTEMPS.**
+                # ⚖️ Ce qui ne change PAS : un refus qui n'est pas un quota
+                # (paramètre invalide, zone inconnue…) sort toujours tout de
+                # suite — réessayer ne le fera pas changer d'avis.
                 if isinstance(rep, dict) and rep.get('error'):
-                    sys.exit('Open-Meteo REFUSE la demande : %s'
-                             % rep.get('reason', 'sans raison donnée'))
+                    raison = rep.get('reason', 'sans raison donnée')
+                    if not _refus_de_quota(raison):
+                        sys.exit('Open-Meteo REFUSE la demande : %s' % raison)
+                    ok, pourquoi = _encore_le_temps()
+                    if not ok:
+                        sys.exit('Open-Meteo refuse pour quota depuis trop '
+                                 'longtemps (%s) : %s' % (pourquoi, raison))
+                    print('Open-Meteo refuse pour quota (« %s ») — nouvelle '
+                          'tentative dans %d min.' % (raison, PAUSE_QUOTA // 60),
+                          flush=True)
+                    time.sleep(PAUSE_QUOTA)
+                    continue        # sans toucher à `n` : voir plus haut
                 return rep
         else:
             dernier = out.stderr.strip() or 'réponse vide'
         time.sleep(2 * (n + 1))
+        n += 1
     sys.exit('Open-Meteo injoignable après %d essais : %s' % (essais, dernier))
 
 

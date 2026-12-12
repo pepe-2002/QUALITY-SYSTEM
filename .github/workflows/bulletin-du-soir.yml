@@ -166,6 +166,15 @@ jobs:
     # 👉 Pour le lever : passer à une version de Playwright qui supporte la
     # nouvelle Ubuntu, PUIS seulement changer cette ligne.
     runs-on: ubuntu-24.04
+    # ⏱️ 12/12/2026 — BORNE DE TEMPS, et c'est ma propre règle appliquée à
+    # moi-même (manuel § 10 septies quater, écrit le 08/12) : « les deux seules
+    # vraies réponses à une lenteur sont de ne plus en dépendre, ou de borner le
+    # temps — un garde-temps rend la lenteur visible et traitable ».
+    # Sans elle, le défaut de GitHub est de **6 heures** : un travail bloqué le
+    # resterait jusqu'à 1h du matin sans que personne ne l'apprenne.
+    # 100 min = les 80 min de patience de `bulletin.py` devant un quota, plus
+    # la marge du reste (installation, fabrication, publication : ~2 min).
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
 

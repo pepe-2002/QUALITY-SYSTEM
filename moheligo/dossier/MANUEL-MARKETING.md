@@ -689,6 +689,33 @@ qu'on paye plus tard et plus cher que le soir manqué. Le choix d'une seconde
 source se fait **à froid**, comparé plusieurs jours — et comme il coûte de
 l'argent, c'est du **B** (§ 12.2 ter).
 
+### 10 septies quinquies. ⏳ UN QUOTA EST UN « PAS MAINTENANT » — ET LA PATIENCE VA DANS LE PROGRAMME, PAS DANS LE FILET
+
+Règle du **12/12/2026**, écrite après **deux soirs** au même refus de quota chez
+le fournisseur de prévision, avec deux fins opposées :
+· **29/11** — refus à 19h29, un cron de secours repasse à **20h55** : sorti.
+· **11/12** — refus à 19h26, et **aucun cron ne tombe entre 19h45 et 23h00** ;
+  les suivants arrivent à 1h28, 2h30, 3h24 du matin, donc bridés. **Manqué.**
+
+📌 **DEUX LEÇONS, ET LA SECONDE ANNULE UNE CONCLUSION QUE J'AVAIS TIRÉE.**
+1. **UN QUOTA N'EST PAS UNE PANNE, C'EST UN « PAS MAINTENANT » : ON NE RÉESSAIE
+   PAS PLUS VITE, ON RÉESSAIE PLUS LONGTEMPS.** Quatre essais en deux minutes ne
+   font que confirmer le non ; une demande toutes les huit minutes pendant une
+   heure attrape la libération. L'échelle du réessai doit coller à l'échelle de
+   la cause, pas à celle de notre impatience.
+2. **LE FILET NE PROTÈGE QUE S'IL TOMBE DANS LA FENÊTRE.** L'horloge qui déclenche
+   les secours n'est pas fiable sur l'heure (mesuré : 8 h 43 de retard le 28/08,
+   aucun passage utile le 11/12). Le 29/11, ce n'est pas le filet qui a marché :
+   **c'est la chance qui a eu l'air d'un mécanisme.**
+➡️ **Donc la patience se met dans le programme**, qui tourne à coup sûr, et pas
+dans un déclencheur dont on ne maîtrise pas l'heure. Avec deux bornes
+obligatoires : un **budget** (sinon on attend sans fin) et une **heure limite**
+(sinon on publie la nuit, ce qui est nuisible — leçon du 28/08).
+
+⚠️ Et deux compteurs ne doivent jamais se partager : une attente de quota ne
+consomme pas les essais prévus pour une coupure réseau, sinon la patience est
+rognée à l'insu de celui qui l'a écrite.
+
 ### 10 septies quater. 🐌 UNE LENTEUR N'EST PAS UN ÉCHEC — C'EST UNE PANNE QUI RÉUSSIT
 
 Mesure du **08/12/2026**. Le bulletin du soir est sorti **7 minutes en retard** :

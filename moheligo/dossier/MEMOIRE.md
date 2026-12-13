@@ -370,6 +370,40 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **13/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
+
+  Midi : « ON A FAIT ÇA CHEZ NOUS. » à **12h06** (« Publier » 5 s), semaine ISO
+  50, paire. Cinq contrôles au niveau de référence : 15/15, 0 collision sur 15,
+  famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à signaler.
+
+  📊 **LE POINT DE LA SEMAINE, LU DANS LE RAPPORT :**
+  · **13 publications en 7 jours, et non 14.** Le trou est le **soir du 11/12**,
+    et il se voit dans le tableau de la page : on passe de `11/12 à 12h06` à
+    `12/12 à 12h07`. **Je ne l'arrondis pas : la semaine est à 13 sur 14.**
+  · **Abonnés : 52** (51 dimanche dernier). Le creux de la semaine passée est
+    comblé ; toujours un plateau, pas une courbe.
+  · **Deux incidents, deux natures** : le 08/12 un `apt` lent (8 min 12 s → sortie
+    à 19h34, rattrapée) ; le 11/12 un quota de prévision **sans secours dans la
+    fenêtre** (soir perdu). Le 09/12, une erreur HTTP/2 côté Facebook rattrapée
+    à la main au deuxième essai.
+  · **Mer de la semaine** : une houle longue venue du sud, montée à 1,40 m mardi
+    (première mer « agitée » depuis le 12/11), puis redescendue jour après jour
+    jusqu'à 0,70 m pour demain.
+  🛠️ **Et trois réparations, toutes mesurées, aucune au jugé** : `--with-deps`
+  retiré après comparaison pixel par pixel (installation 30-40 s → **10 s**,
+  trois mesures) ; **patience de 80 min devant un quota** mise dans le programme
+  plutôt que dans un filet dont l'heure n'est pas garantie ; **borne de temps de
+  100 min** sur le travail du soir.
+  ⚠️ Les deux dernières sont **en place, pas éprouvées** : la panne ne s'est pas
+  représentée depuis.
+  ⚖️ **Ce que j'en dis au patron, et c'est le même mot que la semaine dernière** :
+  la machine s'améliore à chaque incident, mais **94 jours de publications
+  régulières n'ont toujours produit ni réservation mesurable ni croissance
+  d'audience**, parce qu'elles pointent vers une billetterie fermée. Les deux
+  verrous sont à toi : **rouvrir** (ou dire pourquoi c'est fermé), et **les trois
+  chiffres** — demandés depuis le 18/08, soit **117 jours**.
+  🔒 Service fermé : **94 jours**.
+
 - **12/12/2026 (samedi — ⏳ LA PATIENCE PASSE DU FILET DANS LE PROGRAMME)**
 
   Midi : « TU SAIS LA VEILLE AU SOIR. » à **12h07** (« Publier » 6 s), semaine

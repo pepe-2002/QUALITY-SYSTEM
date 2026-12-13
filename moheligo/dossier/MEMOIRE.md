@@ -403,6 +403,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   verrous sont à toi : **rouvrir** (ou dire pourquoi c'est fermé), et **les trois
   chiffres** — demandés depuis le 18/08, soit **117 jours**.
   🔒 Service fermé : **94 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 7 s), prévision du **lundi
+  14 décembre — mer peu agitée, houle 0,72 m, vent 10 km/h sud-ouest, période
+  9,6 s**. Pas de refus de quota ce soir non plus : la patience reste **en
+  place, non éprouvée**. Vérifié au tableau de la page. Abonnés : 52.
 
 - **12/12/2026 (samedi — ⏳ LA PATIENCE PASSE DU FILET DANS LE PROGRAMME)**
 

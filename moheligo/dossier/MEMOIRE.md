@@ -377,6 +377,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   0 collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py`
   rien à signaler. Abonnés : **52**.
   🔒 Service fermé : **95 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 7 s), prévision du **mardi
+  15 décembre — mer peu agitée, houle 1,04 m, vent 6 km/h sud-ouest, période
+  7,7 s**. La houle remonte d'un tiers (0,72 → 1,04 m) alors que le vent tombe à
+  6 km/h : encore une houle de fond, pas une mer de vent. Vérifié au tableau.
 
 - **13/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
 

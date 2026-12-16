@@ -376,6 +376,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   20,5 %, `controle.py` rien à signaler. Abonnés : **52**. Rien à regénérer (le
   visuel du mercredi n'affiche pas de date).
   🔒 Service fermé : **97 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 6 s), prévision du **jeudi
+  17 décembre — mer peu agitée, houle 1,00 m, vent 5 km/h nord, période 9,4 s**.
+  Troisième soir de suite autour du mètre avec un vent quasi nul : la houle de
+  fond s'installe. Vérifié au tableau de la page.
 
 - **15/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h06**
   (« Publier » 5 s), semaine ISO 51, impaire. Cinq contrôles au niveau de

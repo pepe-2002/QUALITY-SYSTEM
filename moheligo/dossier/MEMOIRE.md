@@ -370,6 +370,13 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **17/12/2026 (jeudi)** — midi : « TU N'ES QU'À UNE TRAVERSÉE. » à **12h06**
+  (« Publier » 7 s), semaine ISO 51, impaire — visuel de quinzaine impaire,
+  parité vérifiée au calendrier. Cinq contrôles au niveau de référence : 15/15,
+  0 collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py`
+  rien à signaler. Abonnés : **52**.
+  🔒 Service fermé : **98 jours**.
+
 - **16/12/2026 (mercredi)** — midi : « TA DATE CHANGE, PAS TON BILLET. » à
   **12h06** (« Publier » 6 s), semaine ISO 51, impaire. Cinq contrôles au niveau
   de référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation

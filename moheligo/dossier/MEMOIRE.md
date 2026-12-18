@@ -375,6 +375,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
   20,5 %, `controle.py` rien à signaler. Abonnés : **52**.
   🔒 Service fermé : **99 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 7 s), prévision du **samedi
+  19 décembre — mer peu agitée, houle 0,92 m, vent 16 km/h nord-est, période
+  8,8 s**. L'alizé de nord-est revient (7 → 16 km/h) après cinq jours de vent
+  quasi nul. Vérifié au tableau de la page.
 
 - **17/12/2026 (jeudi)** — midi : « TU N'ES QU'À UNE TRAVERSÉE. » à **12h06**
   (« Publier » 7 s), semaine ISO 51, impaire — visuel de quinzaine impaire,

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-20",
+  "etat": "MER PEU AGITÉE",
+  "houle_m": 0.68,
+  "periode_s": 8.3,
+  "vent_kmh": 13,
+  "vent_direction": "est",
+  "courbe_5h_13h": [
+    0.72,
+    0.7,
+    0.68,
+    0.68,
+    0.66,
+    0.66,
+    0.64,
+    0.64,
+    0.64
+  ],
+  "releve": "le 20/12 à 00h12",
+  "source": "Open-Meteo Marine + Forecast"
+}

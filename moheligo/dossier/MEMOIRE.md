@@ -376,6 +376,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %,
   `controle.py` rien à signaler. Abonnés : **52**.
   🔒 Service fermé : **100 jours.** Cent jours sans vendre une traversée.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 7 s), prévision du **dimanche
+  20 décembre — mer peu agitée, houle 0,68 m, vent 18 km/h nord-est, période
+  8,3 s**. L'alizé continue de monter (16 → 18 km/h) mais la houle baisse :
+  mer courte de vent plutôt que houle de fond. Vérifié au tableau de la page.
 
 - **18/12/2026 (vendredi)** — midi : « TU PARS. TU REVIENS. » à **12h06**
   (« Publier » 8 s), semaine ISO 51, impaire. Cinq contrôles au niveau de

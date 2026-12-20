@@ -396,6 +396,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   ça. Les deux verrous sont à toi : **rouvrir** (ou dire pourquoi c'est fermé) et
   **les trois chiffres**, demandés depuis le 18/08 — **124 jours**.
   🔒 Service fermé : **101 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 7 s), prévision du **lundi
+  21 décembre — mer peu agitée, houle 0,56 m, vent 13 km/h sud-est, période
+  7,8 s**. L'alizé retombe et bascule au sud-est, la houle avec lui : bonne
+  matinée pour entamer la semaine. Vérifié au tableau de la page.
 
 - **19/12/2026 (samedi)** — midi : « ON NE VISITE PAS MOHÉLI. ON Y REVIENT. » à
   **12h06** (« Publier » 5 s), semaine ISO 51, impaire — visuel de quinzaine

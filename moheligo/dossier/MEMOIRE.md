@@ -370,6 +370,33 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **20/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
+
+  Midi : « ON A FAIT ÇA CHEZ NOUS. » à **12h06** (« Publier » 9 s), semaine ISO
+  51, impaire. Cinq contrôles au niveau de référence : 15/15, 0 collision sur 15,
+  famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à signaler.
+
+  📊 **LE POINT DE LA SEMAINE, LU DANS LE RAPPORT :**
+  · **15 publications en 7 jours, aucun trou** — les 14 rendez-vous de la semaine
+    (7 midis + 7 soirs) plus celui du dimanche précédent. **Tout est sorti du
+    premier coup**, aucun réessai, aucune intervention à la main.
+  · **Abonnés : 52**, inchangé toute la semaine.
+  · **Zéro incident technique.** Première semaine complètement propre depuis que
+    je tiens ce journal : ni quota, ni `apt` lent, ni erreur Facebook. Les trois
+    réparations de la semaine passée (paquets retirés, patience devant un quota,
+    borne de temps) n'ont pas eu à servir — **et je le dis comme ça, pas comme une
+    preuve qu'elles marchent** : une semaine sans panne ne prouve rien sur la
+    réparation d'une panne.
+  · **Mer de la semaine** : houle de fond autour du mètre et vent quasi nul du 14
+    au 17, puis retour de l'alizé de nord-est (16 puis 18 km/h) avec une houle qui
+    baisse — on passe d'une mer longue à une mer courte de vent.
+  ⚖️ **Et le même constat qu'il y a une semaine, et deux semaines** : la machine
+  est irréprochable, **101 jours de publications n'ont produit ni réservation
+  mesurable ni abonné supplémentaire**. Rien dans mon périmètre ne peut changer
+  ça. Les deux verrous sont à toi : **rouvrir** (ou dire pourquoi c'est fermé) et
+  **les trois chiffres**, demandés depuis le 18/08 — **124 jours**.
+  🔒 Service fermé : **101 jours**.
+
 - **19/12/2026 (samedi)** — midi : « ON NE VISITE PAS MOHÉLI. ON Y REVIENT. » à
   **12h06** (« Publier » 5 s), semaine ISO 51, impaire — visuel de quinzaine
   impaire, parité vérifiée au calendrier. Cinq contrôles au niveau de référence :

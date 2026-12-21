@@ -370,6 +370,14 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **21/12/2026 (lundi)** — midi : « TU N'INSTALLES RIEN. » à **12h06**
+  (« Publier » 4 s), **semaine ISO 52, PAIRE** : la quinzaine rebascule (jeudi
+  « ON CONNAÎT CETTE MER », samedi « TU SAIS LA VEILLE AU SOIR »), parité
+  vérifiée au calendrier. Cinq contrôles au niveau de référence : 15/15, 0
+  collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien
+  à signaler. Abonnés : **52**.
+  🔒 Service fermé : **102 jours**.
+
 - **20/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
 
   Midi : « ON A FAIT ÇA CHEZ NOUS. » à **12h06** (« Publier » 9 s), semaine ISO

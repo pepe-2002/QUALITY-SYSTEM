@@ -377,6 +377,10 @@ recharger ce sujet ici, ce n'est pas du marketing.
   collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien
   à signaler. Abonnés : **52**.
   🔒 Service fermé : **102 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 7 s), prévision du **mardi
+  22 décembre — mer BELLE, houle 0,48 m, vent 3 km/h sud, période 7,9 s**.
+  Première « mer belle » depuis le 02/12, et **le vent le plus faible jamais
+  relevé** (3 km/h) : mer d'huile. Vérifié au tableau de la page.
 
 - **20/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
 

@@ -375,6 +375,9 @@ recharger ce sujet ici, ce n'est pas du marketing.
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
   20,5 %, `controle.py` rien à signaler. Abonnés : **52**.
   🔒 Service fermé : **103 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 9 s), prévision du **mercredi
+  23 décembre — mer peu agitée, houle 0,74 m, vent 6 km/h sud-est, période
+  6,5 s**. Vérifié au tableau de la page.
 
 - **21/12/2026 (lundi)** — midi : « TU N'INSTALLES RIEN. » à **12h06**
   (« Publier » 4 s), **semaine ISO 52, PAIRE** : la quinzaine rebascule (jeudi

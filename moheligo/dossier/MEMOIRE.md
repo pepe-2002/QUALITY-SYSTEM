@@ -376,6 +376,9 @@ recharger ce sujet ici, ce n'est pas du marketing.
   collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien
   à signaler. Abonnés : **52**.
   🔒 Service fermé : **105 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 5 s), prévision du **vendredi
+  25 décembre — mer peu agitée, houle 0,98 m, vent 5 km/h est, période 8,8 s**.
+  Vérifié au tableau de la page.
 
 - **23/12/2026 (mercredi)** — midi : « TA DATE CHANGE, PAS TON BILLET. » à
   **12h06** (« Publier » 5 s), semaine ISO 52, paire. Cinq contrôles au niveau

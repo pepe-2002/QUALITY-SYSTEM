@@ -375,6 +375,9 @@ recharger ce sujet ici, ce n'est pas du marketing.
   référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
   20,5 %, `controle.py` rien à signaler. Abonnés : **52**.
   🔒 Service fermé : **106 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 6 s), prévision du **samedi
+  26 décembre — mer peu agitée, houle 0,98 m, vent 8 km/h sud-est, période
+  10,1 s**. Vérifié au tableau de la page.
 
 - **24/12/2026 (jeudi)** — midi : « ON CONNAÎT CETTE MER. » à **12h06**
   (« Publier » 7 s), semaine ISO 52, paire — visuel de quinzaine paire, parité

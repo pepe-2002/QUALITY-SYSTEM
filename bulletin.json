@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-27",
+  "etat": "MER AGITÉE",
+  "houle_m": 1.39,
+  "periode_s": 9.6,
+  "vent_kmh": 21,
+  "vent_direction": "nord-est",
+  "courbe_5h_13h": [
+    1.36,
+    1.38,
+    1.38,
+    1.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4,
+    1.4
+  ],
+  "releve": "le 26/12 à 19h27",
+  "source": "Open-Meteo Marine + Forecast"
+}

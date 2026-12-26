@@ -376,6 +376,27 @@ recharger ce sujet ici, ce n'est pas du marketing.
   collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien
   à signaler. Abonnés : **52**.
   🔒 Service fermé : **107 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 6 s), prévision du **dimanche
+  27 décembre — mer AGITÉE, houle 1,39 m, vent 21 km/h nord-est, période 9,6 s**.
+  Deuxième « agitée » du mois (après le 08/12) ; cette fois le vent est au
+  rendez-vous (21 km/h), donc c'est une vraie mer d'alizé, pas une houle de fond.
+  Vérifié au tableau de la page.
+
+  🔎 **ET UNE CORRECTION DE MÉTHODE, ATTRAPÉE DE JUSTESSE.** En relisant
+  l'exécution j'ai d'abord vu « Publier — **sautée** » et j'ai failli l'annoncer.
+  Vérification faite : **je ne lisais pas la bonne exécution.** Deux exécutions
+  portaient le même commit — la mienne (`push`, n° 1285, publiée à 19h26) et un
+  `cron` arrivé 84 s plus tard (n° 1286), **bridé à juste titre** puisque 19h27
+  est avant l'ouverture de la fenêtre du filet (19h45). Ma boucle d'attente
+  prenait « la dernière exécution avec ce commit », donc le cron.
+  📌 **UN COMMIT NE DÉSIGNE PAS UNE EXÉCUTION : DEUX DÉCLENCHEURS PEUVENT PORTER
+  LE MÊME SHA.** Pour lire la bonne, il faut filtrer sur **`event=push`**, pas
+  seulement sur le commit. Sans ce réflexe j'annonçais « rien n'est sorti » alors
+  que le bulletin était sur la page — l'erreur inverse de celle du 24/11, et
+  aussi fausse.
+  ✅ Ce qui m'a sauvé, c'est la règle qui tient depuis un mois : **le tableau de
+  la page fait preuve, pas l'état d'une étape.** Le tableau disait 19h26 ; c'est
+  la contradiction entre les deux qui m'a fait chercher.
 
 - **25/12/2026 (vendredi)** — midi : « TU PARS. TU REVIENS. » à **12h06**
   (« Publier » 6 s), semaine ISO 52, paire. Cinq contrôles au niveau de

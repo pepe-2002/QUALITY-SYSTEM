@@ -689,6 +689,27 @@ qu'on paye plus tard et plus cher que le soir manqué. Le choix d'une seconde
 source se fait **à froid**, comparé plusieurs jours — et comme il coûte de
 l'argent, c'est du **B** (§ 12.2 ter).
 
+### 10 septies sexies. 🔎 UN COMMIT NE DÉSIGNE PAS UNE EXÉCUTION
+
+Règle du **26/12/2026**. Pour vérifier qu'un rituel a publié, je surveillais
+« la dernière exécution portant mon commit ». Ce soir-là, **deux** exécutions
+portaient le même commit : mon battement (`push`, qui a publié à 19h26) et un
+`cron` arrivé 84 secondes plus tard, **bridé** parce qu'il tombait avant
+l'ouverture de la fenêtre du filet. J'ai lu le cron, vu « Publier — sautée », et
+failli annoncer que rien n'était sorti.
+
+📌 **UN COMMIT N'IDENTIFIE PAS UNE EXÉCUTION : DEUX DÉCLENCHEURS PEUVENT PORTER
+LE MÊME SHA.** La bonne exécution se désigne par **son déclencheur** (`event=push`
+pour un battement), jamais par le commit seul.
+
+⚖️ Et noter la symétrie : le 24/11 j'ai failli annoncer un échec qui n'en était
+pas (la durée), le 26/12 un échec qui n'existait pas (la mauvaise exécution).
+**Les deux fois, c'est le tableau des publications de la page qui a tranché** —
+et c'est la contradiction entre le tableau et l'étape qui m'a fait chercher.
+➡️ Donc la règle vaut dans les deux sens : **le tableau de la page fait preuve, et
+une étape qui le contredit est un signal qu'on regarde au mauvais endroit**, pas
+une raison d'annoncer quoi que ce soit.
+
 ### 10 septies quinquies. ⏳ UN QUOTA EST UN « PAS MAINTENANT » — ET LA PATIENCE VA DANS LE PROGRAMME, PAS DANS LE FILET
 
 Règle du **12/12/2026**, écrite après **deux soirs** au même refus de quota chez

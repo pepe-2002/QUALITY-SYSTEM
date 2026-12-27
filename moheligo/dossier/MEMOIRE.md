@@ -394,6 +394,11 @@ recharger ce sujet ici, ce n'est pas du marketing.
   **rouvrir** (ou dire pourquoi c'est fermé) et **les trois chiffres**, demandés
   depuis le 18/08 — **131 jours**.
   🔒 Service fermé : **108 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 6 s), prévision du **lundi
+  28 décembre — mer AGITÉE, houle 1,42 m, vent 27 km/h nord-est, période 8,8 s**.
+  Deuxième « agitée » de suite et **le vent le plus fort de la série** (27 km/h) :
+  l'alizé de saison s'installe pour de bon. Vérifié au tableau de la page
+  (exécution du `push` vérifiée au déclencheur).
 
 - **26/12/2026 (samedi)** — midi : « TU SAIS LA VEILLE AU SOIR. » à **12h06**
   (« Publier » 7 s), semaine ISO 52, paire — visuel de quinzaine paire, parité

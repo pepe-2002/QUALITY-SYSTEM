@@ -370,6 +370,31 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **27/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
+
+  Midi : « ON A FAIT ÇA CHEZ NOUS. » à **12h06** (« Publier » 6 s), semaine ISO
+  52, paire. Cinq contrôles au niveau de référence : 15/15, 0 collision sur 15,
+  famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à signaler.
+  ✅ Première surveillance filtrée sur **`event=push`** (leçon d'hier soir) :
+  l'exécution lue est bien la mienne, vérifié en relisant son déclencheur.
+
+  📊 **LE POINT DE LA SEMAINE :**
+  · **14 publications en 7 jours, aucun trou** — les 14 rendez-vous, tous sortis
+    **du premier coup**. Deuxième semaine consécutive sans rattrapage.
+  · **Abonnés : 52**, inchangé depuis le 07/12 — **trois semaines de plateau.**
+  · **Zéro incident technique.** Le seul fait notable est une erreur de MA
+    lecture, pas du système (hier soir, la mauvaise exécution lue).
+  · **Mer de la semaine** : très calme du lundi au vendredi (jusqu'à 0,48 m avec
+    3 km/h de vent, records de la série), puis retour de l'alizé de nord-est et
+    **mer agitée pour dimanche** (1,39 m, 21 km/h).
+  ⚖️ **Rien de neuf à dire sur le fond, et c'est en soi l'information** : la
+  machine tourne sans faute depuis quinze jours, et **108 jours de publications
+  n'ont toujours produit ni réservation mesurable ni abonné supplémentaire.**
+  Je n'ai plus de levier technique à actionner. Les deux verrous restent à toi :
+  **rouvrir** (ou dire pourquoi c'est fermé) et **les trois chiffres**, demandés
+  depuis le 18/08 — **131 jours**.
+  🔒 Service fermé : **108 jours**.
+
 - **26/12/2026 (samedi)** — midi : « TU SAIS LA VEILLE AU SOIR. » à **12h06**
   (« Publier » 7 s), semaine ISO 52, paire — visuel de quinzaine paire, parité
   vérifiée au calendrier. Cinq contrôles au niveau de référence : 15/15, 0

@@ -377,6 +377,9 @@ recharger ce sujet ici, ce n'est pas du marketing.
   collision sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien
   à signaler. Abonnés : **52**.
   🔒 Service fermé : **109 jours**.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 7 s), prévision du **mardi
+  29 décembre — mer AGITÉE, houle 1,36 m, vent 19 km/h nord-est, période 7,8 s**.
+  Troisième « agitée » de suite : l'alizé tient. Vérifié au tableau de la page.
 
 - **27/12/2026 (dimanche — 📊 POINT DE LA SEMAINE)**
 

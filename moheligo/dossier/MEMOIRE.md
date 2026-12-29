@@ -370,6 +370,16 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **29/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h07**
+  (« Publier » 5 s), **semaine ISO 53, impaire** (quinzaine confirmée hier :
+  jeudi « TU N'ES QU'À UNE TRAVERSÉE », samedi « ON NE VISITE PAS MOHÉLI »),
+  parité relue au calendrier et non supposée. Cinq contrôles au niveau de
+  référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
+  20,5 %, `controle.py` rien à signaler. Surveillance filtrée sur
+  **`event=push`** : exécution n° 52487888755, lue au tableau de la page —
+  une seule parution, pas de doublon. Abonnés : **52** (23e jour de plateau).
+  🔒 Service fermé : **110 jours**, toujours sans raison donnée.
+
 - **28/12/2026 (lundi)** — midi : « TU N'INSTALLES RIEN. » à **12h06**
   (« Publier » 7 s), **semaine ISO 53, IMPAIRE** : la quinzaine rebascule (jeudi
   « TU N'ES QU'À UNE TRAVERSÉE », samedi « ON NE VISITE PAS MOHÉLI »), parité

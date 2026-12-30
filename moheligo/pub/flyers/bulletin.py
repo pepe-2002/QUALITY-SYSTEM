@@ -168,6 +168,19 @@ def cardinal(deg):
     return ROSE[int((deg % 360) / 45 + .5) % 8]
 
 
+def de_direction(d):
+    """« de nord-est », mais « d'est » et « d'ouest ».
+
+    Écrit le 30/12/2026, après avoir publié « vent 9 km/h de est » sur la page
+    ET « VENT DE EST » sur l'image. Deux des huit points de la rose commencent
+    par une voyelle (`est`, `ouest`) : une fois sur quatre, en moyenne, le
+    bulletin partait en mauvais français. 📌 La préposition se calcule là où le
+    mot est choisi, jamais dans le gabarit : un gabarit ne sait pas quelle
+    direction il recevra.
+    """
+    return ("d'" if d[0] in 'aeiouéèAEIOU' else 'de ') + d
+
+
 def fr_date(d):
     return f'{JOURS[d.weekday()]} {d.day} {MOIS[d.month - 1]}'
 
@@ -274,6 +287,9 @@ def main():
         'HOULE': f'{houle:.1f}'.replace('.', ','),
         'VENT': f'{v:.0f}',
         'DIRV': dirv.upper(),
+        # la préposition est collée ici, pas dans le gabarit : voir
+        # `de_direction()`. « VENT D'EST », jamais « VENT DE EST ».
+        'DE_DIRV': de_direction(dirv).upper(),
         'PERIODE': f'{periode:.1f}'.replace('.', ','),
         'AMPLI': ampli, 'AMPLI_LAB': ampli_lab, 'PLAGE': plage,
         'COURBE': courbe_d, 'AIRE': aire_d, 'POINTS': points, 'HEURES': heures,
@@ -335,7 +351,7 @@ moheligo.com — WhatsApp +269 479 43 28"""
     texte = f"""LA MER DE DEMAIN, CE SOIR.
 
 Demain matin entre Ouroveni et Hoani : {etat.lower()}.
-Houle {vals['HOULE']} m, vent {vals['VENT']} km/h de {dirv}, période {vals['PERIODE']} secondes.
+Houle {vals['HOULE']} m, vent {vals['VENT']} km/h {de_direction(dirv)}, période {vals['PERIODE']} secondes.
 {conseil}
 
 C’est ça, MoheliGo : tu sais avant de quitter la maison.

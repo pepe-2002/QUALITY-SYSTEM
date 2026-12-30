@@ -689,6 +689,34 @@ qu'on paye plus tard et plus cher que le soir manqué. Le choix d'une seconde
 source se fait **à froid**, comparé plusieurs jours — et comme il coûte de
 l'argent, c'est du **B** (§ 12.2 ter).
 
+### 10 septies octies. 🔤 UN GABARIT NE SAIT PAS CE QU'IL VA RECEVOIR
+
+Règle du **30/12/2026**, trouvée en relisant le texte que je venais de publier.
+Le bulletin du soir a écrit, sur la page **et** sur l'image : « vent 9 km/h
+**de est** », « **VENT DE EST** ». La préposition était écrite en dur à deux
+endroits — `de {dirv}` dans le programme, `VENT DE {{DIRV}}` dans le gabarit —
+alors que **deux des huit points de la rose commencent par une voyelle** (`est`,
+`ouest`). Une fois sur quatre en moyenne, depuis le 07/08, le bulletin partait
+en mauvais français. Aucun contrôle ne pouvait le voir : les cinq vérifient la
+mise en page et les interdits, pas la grammaire d'un mot inséré.
+
+📌 **UNE PRÉPOSITION, UN ACCORD, UN PLURIEL SE CALCULENT LÀ OÙ LE MOT EST
+CHOISI, JAMAIS DANS LE GABARIT.** Un gabarit est un moule : il ne sait pas quelle
+valeur il recevra, donc tout ce qui dépend de la valeur doit arriver **avec**
+elle, déjà accordé. Ici : `de_direction()` renvoie « de nord-est » ou « d'est »,
+et le gabarit n'écrit plus que `{{DE_DIRV}}`.
+
+⚖️ Les trois pièges de la même famille, à chercher dans tout texte fabriqué :
+**l'élision** (de/d', le/l'), **l'accord** (un départ / deux départs, « 1 jour »
+/ « 2 jours »), **le genre** (ce/cette). Chacun est invisible tant que la valeur
+qui le déclenche n'est pas tombée.
+
+⛔ Et la contrainte qui rend la règle sérieuse : **un post publié ne se rattrape
+pas.** Le bulletin de ce soir reste faux sur la page pour toujours. On ne corrige
+pas un texte déjà parti — on corrige la source pour le suivant. D'où le réflexe :
+**relire le texte produit, pas seulement vérifier que le rituel a publié.** Le
+tableau de la page prouve qu'un post est sorti ; il ne dit rien de ce qu'il dit.
+
 ### 10 septies septies. 📋 UNE CONSIGNE FIGÉE N'EST PAS UN RELEVÉ
 
 Règle du **30/12/2026**. La consigne de midi, enregistrée une fois pour toutes,

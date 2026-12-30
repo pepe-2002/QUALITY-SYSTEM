@@ -377,6 +377,26 @@ recharger ce sujet ici, ce n'est pas du marketing.
   (`event=push`), lue au tableau de la page. Abonnés : **52** (24e jour de
   plateau).
   🔒 Service fermé : **111 jours**, toujours sans raison donnée.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 6 s, Chromium 12 s), prévision du
+  **jeudi 31 décembre — mer PEU AGITÉE, houle 0,82 m, vent 9 km/h d'est,
+  période 8,3 s**. L'alizé continue de retomber : deuxième soir de « peu
+  agitée », et la houle la plus basse depuis le 26/12. Vérifié au tableau de la
+  page, exécution n° 52791324376 (`event=push`), 15 parutions sur 7 jours.
+  🔤 **Défaut de langue trouvé dans le texte publié CE SOIR, corrigé à la
+  source** : le bulletin a écrit « vent 9 km/h **de est** » dans la légende et
+  « **VENT DE EST** » sur l'image. La préposition était collée en dur — `de
+  {dirv}` dans `bulletin.py:338` et `VENT DE {{DIRV}}` dans le gabarit — alors
+  que **deux des huit points de la rose commencent par une voyelle** (`est`,
+  `ouest`). Une fois sur quatre en moyenne, le bulletin partait donc en mauvais
+  français, et personne ne l'avait vu depuis le 07/08. Corrigé par
+  `de_direction()` dans `bulletin.py`, nouveau trou `{{DE_DIRV}}` au gabarit,
+  les huit directions essayées (« de nord-est », « d'est », « d'ouest »…).
+  Cinq contrôles inchangés après la retouche, et `controle.py` compte
+  maintenant **18 valeurs** au gabarit du soir au lieu de 17.
+  ⛔ Le post de ce soir, lui, reste faux : **un post publié ne se rattrape
+  pas**. La correction vaut à partir de demain soir.
+  📌 Leçon : **une préposition se calcule là où le mot est choisi, jamais dans
+  le gabarit** — un gabarit ne sait pas quelle direction il recevra.
   ⚠️ **La consigne de 12h05 est périmée sur deux points, et je la corrige depuis
   la source, pas l'inverse** : elle annonce « 🟢 SERVICE OUVERT (`OUVERT =
   True`) » alors que `service.py:95` dit `OUVERT = False` depuis le 09/09 ; et

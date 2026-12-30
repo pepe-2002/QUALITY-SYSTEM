@@ -689,6 +689,32 @@ qu'on paye plus tard et plus cher que le soir manqué. Le choix d'une seconde
 source se fait **à froid**, comparé plusieurs jours — et comme il coûte de
 l'argent, c'est du **B** (§ 12.2 ter).
 
+### 10 septies septies. 📋 UNE CONSIGNE FIGÉE N'EST PAS UN RELEVÉ
+
+Règle du **30/12/2026**. La consigne de midi, enregistrée une fois pour toutes,
+m'a dit ce matin trois choses fausses, toutes vraies le jour où elle a été
+écrite : **« 🟢 SERVICE OUVERT (`OUVERT = True`) »** (`service.py:95` dit
+`False` depuis le 09/09) ; un **état de référence à 11/11 et 21,4 %** (le vrai
+est 15/15 et 20,5 % depuis l'ajout de quatre visuels) ; et l'ordre de
+**regénérer le mercredi « TU L'AS DÉJÀ » avant tout le reste**, alors que ce
+visuel est dans `RETENUS` et ne publie par aucun chemin.
+
+Aucune de ces trois erreurs n'est une panne : la consigne est un **instantané**,
+et le dépôt, lui, a continué d'avancer. Si je l'avais prise pour un relevé,
+j'aurais pu publier un texte d'ouverture un jour de fermeture — exactement la
+faute que `controle.py` existe pour empêcher.
+
+📌 **UNE CONSIGNE DIT CE QUI ÉTAIT VRAI LE JOUR OÙ ELLE A ÉTÉ ÉCRITE ; SEULE LA
+SOURCE DIT CE QUI EST VRAI AUJOURD'HUI.** Donc, chaque midi, dans cet ordre et
+avant de lire la suite de la consigne : `grep -n "^OUVERT" service.py`, puis
+`python3 calendrier.py`, puis les cinq contrôles. Ce que la consigne affirme
+par-dessus se corrige **dans la source ou dans la consigne**, jamais dans la
+tête, et l'écart se note au journal — sinon il revient demain.
+
+⚖️ Corollaire pour la rédaction : **ne jamais recopier un chiffre d'état dans un
+texte qui ne sera pas relu** (consigne, modèle, README). Un chiffre figé devient
+faux tout seul ; une commande qui va le chercher, non.
+
 ### 10 septies sexies. 🔎 UN COMMIT NE DÉSIGNE PAS UNE EXÉCUTION
 
 Règle du **26/12/2026**. Pour vérifier qu'un rituel a publié, je surveillais

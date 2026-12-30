@@ -370,6 +370,25 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **30/12/2026 (mercredi)** — midi : « TA DATE CHANGE, PAS TON BILLET. » à
+  **12h06** (« Publier » 7 s), semaine ISO 53, impaire. Cinq contrôles au niveau
+  de référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation
+  20,5 %, `controle.py` rien à signaler. Exécution n° 52717772652
+  (`event=push`), lue au tableau de la page. Abonnés : **52** (24e jour de
+  plateau).
+  🔒 Service fermé : **111 jours**, toujours sans raison donnée.
+  ⚠️ **La consigne de 12h05 est périmée sur deux points, et je la corrige depuis
+  la source, pas l'inverse** : elle annonce « 🟢 SERVICE OUVERT (`OUVERT =
+  True`) » alors que `service.py:95` dit `OUVERT = False` depuis le 09/09 ; et
+  elle donne un état de référence à **11/11 et 21,4 %** alors que le vrai est
+  **15/15 et 20,5 %** depuis l'ajout des quatre visuels. Elle demande aussi de
+  regénérer le mercredi « TU L'AS DÉJÀ » avant tout : **sans objet**, ce visuel
+  est dans `RETENUS` et ne publie par aucun chemin depuis le 09/09 ; le mercredi
+  qui sort réellement est « TA DATE CHANGE », vérifié sans date calculée dans
+  `flyer52-ta-date-fb.html`. 📌 **Une consigne figée n'est pas un relevé** : elle
+  dit ce qui était vrai le jour où elle a été écrite. Le `grep` sur `service.py`
+  et le `calendrier.py` du matin passent avant elle, chaque jour.
+
 - **29/12/2026 (mardi)** — midi : « TU PARS VOIR QUELQU'UN. » à **12h07**
   (« Publier » 5 s), **semaine ISO 53, impaire** (quinzaine confirmée hier :
   jeudi « TU N'ES QU'À UNE TRAVERSÉE », samedi « ON NE VISITE PAS MOHÉLI »),

@@ -706,10 +706,25 @@ valeur il recevra, donc tout ce qui dépend de la valeur doit arriver **avec**
 elle, déjà accordé. Ici : `de_direction()` renvoie « de nord-est » ou « d'est »,
 et le gabarit n'écrit plus que `{{DE_DIRV}}`.
 
-⚖️ Les trois pièges de la même famille, à chercher dans tout texte fabriqué :
+⚖️ Les quatre pièges de la même famille, à chercher dans tout texte fabriqué :
 **l'élision** (de/d', le/l'), **l'accord** (un départ / deux départs, « 1 jour »
-/ « 2 jours »), **le genre** (ce/cette). Chacun est invisible tant que la valeur
-qui le déclenche n'est pas tombée.
+/ « 2 jours »), **le genre** (ce/cette), **l'ordinal** (« le 1er janvier », mais
+« le 2 janvier »). Chacun est invisible tant que la valeur qui le déclenche
+n'est pas tombée.
+
+🗓️ **Le 31/12/2026, le quatrième s'est produit** : l'image du bulletin a publié
+« VENDREDI 1 JANVIER ». Et il porte sa propre leçon : **une faute qui ne peut
+apparaître que rarement survit longtemps.** Celle-ci n'était visible que douze
+jours par an, l'élision une fois sur quatre — la première a tenu cinq mois, la
+seconde a été vue tout de suite. ➡️ Donc les valeurs à essayer ne sont pas
+« quelques-unes », ce sont **les cas limites** : le 1er du mois, le pluriel à 0
+et à 1, les deux directions à voyelle, le mois le plus long. Les essayer coûte
+une minute ; les découvrir sur la page coûte un post définitif.
+
+📍 Et la correction va **à un seul endroit**. Les quatre scripts qui écrivaient
+la date à la main, c'étaient quatre occasions de se tromper et une seule chance
+de le remarquer. La règle de langue vit maintenant dans `service.py`, avec
+l'état du service : **une règle recopiée est une règle qui divergera**.
 
 ⛔ Et la contrainte qui rend la règle sérieuse : **un post publié ne se rattrape
 pas.** Le bulletin de ce soir reste faux sur la page pour toujours. On ne corrige

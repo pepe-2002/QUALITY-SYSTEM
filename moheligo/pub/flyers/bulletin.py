@@ -182,7 +182,8 @@ def de_direction(d):
 
 
 def fr_date(d):
-    return f'{JOURS[d.weekday()]} {d.day} {MOIS[d.month - 1]}'
+    # « 1er janvier », pas « 1 janvier » : voir service.quantieme()
+    return f'{JOURS[d.weekday()]} {service.quantieme(d.day)} {MOIS[d.month - 1]}'
 
 
 def main():

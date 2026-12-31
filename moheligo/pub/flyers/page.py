@@ -26,6 +26,11 @@ from datetime import date, datetime, timedelta, timezone
 
 from PIL import Image
 
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+# même raison que dans `rapport.py` : l'écriture des dates vient de
+# `service.quantieme()`, elle n'est pas recopiée ici.
+import service                                            # noqa: E402
+
 LAT_MER, LON_MER = -12.08, 43.54        # couloir Ouroveni – Hoani
 LAT_TERRE, LON_TERRE = -12.28, 43.74    # Fomboni
 # Le proxy de session impose son propre certificat ; sur GitHub ce fichier
@@ -439,7 +444,8 @@ def main():
 
     maintenant = datetime.now(timezone(timedelta(hours=3)))
     demain = maintenant.date() + timedelta(days=1)
-    fr = lambda d: f'{JOURS[d.weekday()]} {d.day} {MOIS[d.month - 1]}'
+    fr = lambda d: (f'{JOURS[d.weekday()]} {service.quantieme(d.day)} '
+                    f'{MOIS[d.month - 1]}')
 
     lignes = ''.join(
         f'<div class="ligne"><span class="q">{q}</span><span class="v">{v}</span>'

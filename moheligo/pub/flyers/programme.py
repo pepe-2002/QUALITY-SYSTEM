@@ -83,7 +83,7 @@ def avis_de_suspension():
     # raison = pas de phrase, et le paragraphe se referme tout seul.
     raison = service.FERMETURE.get('raison')
     return service.VISUEL_AVIS, modele.format(
-        depuis='%d %s' % (d.day, MOIS[d.month - 1]),
+        depuis='%s %s' % (service.quantieme(d.day), MOIS[d.month - 1]),
         cause='%s%s. ' % (raison[0].upper(), raison[1:]) if raison else '',
         # ⚠️ L'annulation dépend de l'état du PAIEMENT, pas de celui du service :
         # le remboursement repasse par MVola (voir service.phrase_remboursement).

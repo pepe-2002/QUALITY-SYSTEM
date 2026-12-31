@@ -370,6 +370,39 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **31/12/2026 (jeudi)** — midi : « TU N'ES QU'À UNE TRAVERSÉE. » à **12h07**
+  (« Publier » 6 s), semaine ISO 53, impaire — conforme à la quinzaine. Cinq
+  contrôles au niveau de référence : 15/15, 0 collision sur 15, famille 5,0/5
+  sur 14, occupation 20,5 %, `controle.py` rien à signaler. Exécution
+  n° 52936652349 (`event=push`). Abonnés : **52** (25e jour de plateau).
+  🔒 Service fermé : **112 jours**, toujours sans raison donnée.
+  🌊 **Soir : bulletin à 19h27** (« Publier » 6 s), prévision du **vendredi
+  1er janvier — mer PEU AGITÉE, houle 1,02 m, vent 27 km/h nord-est, période
+  6,5 s**. La houle remonte un peu et le vent double (27 km/h contre 9 hier),
+  mais la période courte garde la mer sous le seuil d'« agitée ».
+  Exécution n° 52999393661 (`event=push`), vérifié au tableau de la page.
+  🧯 **Le conteneur de session a été remplacé en cours de journée** : le
+  battement de midi était déjà poussé (`9023559`), donc rien n'a été perdu — le
+  dépôt a tenu, exactement ce pour quoi on pousse à chaque étape. Mais la
+  surveillance de l'exécution de midi n'a repris qu'à 19h26, donc **j'ai lu le
+  rapport de midi sept heures après coup**. Il était bon ; il aurait pu ne pas
+  l'être, et personne ne l'aurait su de la journée.
+  🔤 **Deuxième faute de langue en deux jours, trouvée en relisant le visuel
+  parti ce soir** : l'image du bulletin annonçait « **VENDREDI 1 JANVIER** ».
+  En français le premier du mois est un ordinal — « le 1er janvier » — et les
+  autres sont des cardinaux. La faute ne pouvait se voir que **douze jours par
+  an**, d'où sa survie depuis le 07/08.
+  ➡️ Corrigée par `service.quantieme()`, et surtout **mise à un seul endroit** :
+  quatre fichiers écrivaient la date à la main (`bulletin.py`, `rapport.py`,
+  `page.py`, `programme.py`) — quatre occasions de se tromper, une seule chance
+  de le remarquer. `rapport.py` et `page.py` importent désormais `service`.
+  Essayé sur cinq dates (1er et 2 janvier, 21 janvier, 1er février, 31
+  décembre), les cinq scripts compilent, `rapport.py` et `programme.py`
+  tournent, `page.py --help` répond, cinq contrôles inchangés.
+  ⚠️ `de_direction()` (corrigé hier) **n'a toujours pas été éprouvé en vrai** :
+  le vent de ce soir est de nord-est, donc la branche « d'est / d'ouest »
+  n'a pas servi. Un correctif posé n'est pas un correctif éprouvé.
+
 - **30/12/2026 (mercredi)** — midi : « TA DATE CHANGE, PAS TON BILLET. » à
   **12h06** (« Publier » 7 s), semaine ISO 53, impaire. Cinq contrôles au niveau
   de référence : 15/15, 0 collision sur 15, famille 5,0/5 sur 14, occupation

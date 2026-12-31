@@ -616,6 +616,23 @@ def cta_bulletin():
 JOURS = ('lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche')
 
 
+def quantieme(n):
+    """Le numéro du jour dans le mois : « 1er », puis « 2 », « 3 »…
+
+    Écrit le 31/12/2026, après avoir publié « VENDREDI 1 JANVIER » sur l'image
+    du bulletin du soir. En français, le premier du mois est un ORDINAL et les
+    autres sont des cardinaux : « le 1er janvier », mais « le 2 janvier ».
+    La faute ne pouvait se voir que douze jours par an — c'est exactement
+    pourquoi elle tenait depuis le 07/08.
+
+    📌 Cette fonction est ici, dans `service.py`, et non recopiée dans chaque
+    script : quatre fichiers écrivaient la même date à la main
+    (`bulletin.py`, `rapport.py`, `page.py`, `programme.py`), donc quatre
+    occasions de se tromper et une seule chance de le remarquer.
+    """
+    return '1er' if n == 1 else str(n)
+
+
 def paragraphe_reprise():
     """Le paragraphe « QUAND ÇA REPREND » de l'avis de suspension.
 

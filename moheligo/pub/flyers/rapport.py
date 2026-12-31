@@ -31,6 +31,12 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 
 ICI = pathlib.Path(__file__).parent
+sys.path.insert(0, str(ICI))
+# `service.py` est la source unique de l'état du service ET de l'écriture des
+# dates (`quantieme` : « 1er janvier », pas « 1 janvier »). On l'importe ici
+# plutôt que de recopier la règle — voir service.quantieme().
+import service                                            # noqa: E402
+
 COMORES = timezone(timedelta(hours=3))
 MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet',
         'août', 'septembre', 'octobre', 'novembre', 'décembre']
@@ -38,7 +44,7 @@ JOURS = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'
 
 
 def fr(d):
-    return f'{JOURS[d.weekday()]} {d.day} {MOIS[d.month - 1]}'
+    return f'{JOURS[d.weekday()]} {service.quantieme(d.day)} {MOIS[d.month - 1]}'
 
 
 def lire(nom, defaut):

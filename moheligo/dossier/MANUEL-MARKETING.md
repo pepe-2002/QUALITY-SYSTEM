@@ -689,6 +689,39 @@ qu'on paye plus tard et plus cher que le soir manqué. Le choix d'une seconde
 source se fait **à froid**, comparé plusieurs jours — et comme il coûte de
 l'argent, c'est du **B** (§ 12.2 ter).
 
+### 10 septies nonies. 🔁 UNE ALTERNANCE SE COMPTE, ELLE NE SE DÉDUIT PAS D'UN NUMÉRO QUI REPART
+
+Règle du **01/01/2027**, trouvée le matin du passage d'année. La quinzaine —
+une semaine sur deux, deux messages qui alternent le jeudi et le samedi —
+choisissait sa table avec `numéro de semaine ISO % 2`. C'est le raccourci qui
+vient naturellement, et il est faux : **la numérotation ISO repart à 1 chaque
+année**, et une année sur cinq environ en compte 53. 2026 en comptait 53, donc
+semaine 53 (impaire) puis semaine 1 (impaire) : deux fois la même table.
+
+Le dégât n'était pas visible d'un post : c'est le même message deux jeudis de
+suite, et ses partenaires absents trois semaines. Exactement ce que la quinzaine
+existait pour éviter, et rien dans la page ne l'aurait signalé.
+
+📌 **UN COMPTEUR QUI SE REMET À ZÉRO NE PORTE PAS UNE ALTERNANCE.** Pour alterner,
+on compte depuis une **ancre fixe** — ici le nombre de semaines écoulées depuis
+un lundi choisi une fois pour toutes. Le numéro ISO reste bon pour se repérer,
+et il est affiché pour ça ; il ne décide plus. Et les deux sont désormais nommés
+séparément (« semaine ISO 1 », « quinzaine paire ») : **les confondre est ce qui
+a caché le défaut pendant quatre mois.**
+
+⚖️ Deux exigences pour toute correction de ce genre :
+· **Mesurer avant de toucher.** J'ai d'abord imprimé onze jeudis et huit samedis
+  pour voir le défaut, puis les mêmes après correction pour voir qu'il partait.
+  Sans ça, on corrige une impression.
+· **Ne pas rebattre la semaine en cours.** L'ancre a été choisie pour que le
+  samedi déjà programmé garde son visuel. Une correction de rotation qui change
+  ce qui partait demain échange un défaut contre une surprise.
+
+🗓️ Et la famille de pièges : la même erreur attend partout où une date sert de
+compteur — numéro de semaine, numéro de jour dans l'année, numéro de mois. **Tout
+ce qui repart à 1 ment sur la durée.** La prochaine année à 53 semaines est 2032 :
+le correctif doit tenir sans qu'on y repense.
+
 ### 10 septies octies. 🔤 UN GABARIT NE SAIT PAS CE QU'IL VA RECEVOIR
 
 Règle du **30/12/2026**, trouvée en relisant le texte que je venais de publier.

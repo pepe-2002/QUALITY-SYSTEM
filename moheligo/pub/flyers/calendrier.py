@@ -179,6 +179,34 @@ def _valide(entree, jour, moment):
     return visuel, texte, '%s — %s' % (JOURS[jour.weekday()], quoi)
 
 
+# --- 🔁 LA PARITÉ DE LA QUINZAINE, ET POURQUOI CE N'EST PLUS LE NUMÉRO ISO ---
+# 01/01/2027. La quinzaine marchait sur `jour.isocalendar()[1] % 2`. Ça paraît
+# solide : une semaine sur deux. Mais **la numérotation ISO repart à 1 chaque
+# année**, et 2026 comptait 53 semaines. Donc la semaine 53 (impaire) a été
+# suivie de la semaine 1 (impaire) : DEUX semaines impaires de suite.
+#
+# Conséquence, mesurée avant de toucher quoi que ce soit : « TU N'ES QU'À UNE
+# TRAVERSÉE » serait parti le 31/12 ET le 07/01, « ON NE VISITE PAS MOHÉLI » le
+# 02/01 ET le 09/01, pendant que leurs partenaires de quinzaine (« ON CONNAÎT
+# CETTE MER », « TU SAIS LA VEILLE AU SOIR ») attendaient du 26/12 au 16/01 —
+# trois semaines au lieu de deux. Rien d'illisible pour le lecteur, mais
+# exactement ce que la quinzaine existait pour éviter.
+#
+# 📌 **UNE ALTERNANCE SE COMPTE, ELLE NE SE DÉDUIT PAS D'UN NUMÉRO QUI REPART.**
+# Le compteur est maintenant le nombre de semaines écoulées depuis une ancre
+# fixe — il ne se remet jamais à zéro. L'ancre est le lundi de la semaine ISO 52
+# de 2026, qui était « paire » : l'alternance en cours n'est donc pas décalée, et
+# le samedi 02/01 garde le visuel qu'il avait déjà. Une correction de rotation ne
+# doit pas rebattre le programme de la semaine en cours.
+ANCRE_QUINZAINE = datetime.date(2026, 12, 21)   # lundi, ISO 52 — « paire »
+
+
+def semaine_paire(jour):
+    """La semaine de `jour` prend-elle les cases de `QUINZAINE` ?"""
+    lundi = jour - datetime.timedelta(days=jour.weekday())
+    return ((lundi - ANCRE_QUINZAINE).days // 7) % 2 == 0
+
+
 def du_jour(jour=None):
     """(visuel, texte, description) pour la publication de midi, ou None.
 
@@ -192,7 +220,7 @@ def du_jour(jour=None):
     que la liste qu'elle remplace.
     """
     jour = jour or datetime.date.today()
-    paire = jour.isocalendar()[1] % 2 == 0
+    paire = semaine_paire(jour)
     cases = [QUINZAINE.get(jour.weekday()), SEMAINE.get(jour.weekday())]
     if not paire:
         cases.reverse()
@@ -216,9 +244,13 @@ if __name__ == '__main__':
     vides = 0
     for decalage, titre in ((0, 'Cette semaine'), (7, 'La semaine suivante')):
         base = aujourdhui + datetime.timedelta(days=decalage)
-        print('%s (semaine ISO %d, %s) :\n'
+        # ⚠️ « paire » dit la QUINZAINE, pas la parité du numéro ISO : depuis le
+        # 01/01/2027 les deux peuvent différer (voir `semaine_paire`). On affiche
+        # le numéro ISO parce qu'il sert à se repérer, et la quinzaine parce que
+        # c'est elle qui décide. Les confondre, c'est ce qui a caché le défaut.
+        print('%s (semaine ISO %d, quinzaine %s) :\n'
               % (titre, base.isocalendar()[1],
-                 'paire' if base.isocalendar()[1] % 2 == 0 else 'impaire'))
+                 'paire' if semaine_paire(base) else 'impaire'))
         for n in range(7):
             j = base + datetime.timedelta(days=n - base.weekday())
             prevu = du_jour(j)

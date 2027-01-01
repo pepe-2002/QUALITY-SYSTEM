@@ -370,6 +370,36 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **01/01/2027 (vendredi — NOUVELLE ANNÉE)** — midi : « TU PARS. TU REVIENS. »
+  à **12h06** (« Publier » 6 s), exécution n° 53117046767 (`event=push`), lue au
+  tableau de la page. Cinq contrôles au niveau de référence : 15/15, 0 collision
+  sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à
+  signaler. Abonnés : **52** (26e jour de plateau).
+  🔒 Service fermé : **113 jours**, toujours sans raison donnée.
+  ✅ **`quantieme()` éprouvé en production du premier coup** : le rapport
+  s'intitule « Rapport MoheliGo — **vendredi 1er janvier** ». Le correctif d'hier
+  soir n'a pas attendu pour servir — c'était le seul jour de l'année où il
+  pouvait se voir aussi vite.
+  🔁 **Le passage d'année a révélé un défaut de la quinzaine, corrigé
+  aujourd'hui.** La rotation marchait sur `isocalendar()[1] % 2`. Or **la
+  numérotation ISO repart à 1 chaque année**, et 2026 comptait 53 semaines :
+  semaine 53 (impaire) suivie de semaine 1 (impaire), **deux impaires de
+  suite**. Mesuré avant de toucher quoi que ce soit : « TU N'ES QU'À UNE
+  TRAVERSÉE » serait reparti le 07/01 après le 31/12, « ON NE VISITE PAS
+  MOHÉLI » le 09/01 après le 02/01, et leurs partenaires auraient attendu du
+  26/12 au 16/01 — **trois semaines au lieu de deux**.
+  ➡️ La parité se **compte** désormais depuis une ancre fixe
+  (`ANCRE_QUINZAINE`, lundi 21/12/2026, « paire »), donc elle ne se remet
+  jamais à zéro. L'ancre a été choisie pour que **la semaine en cours ne bouge
+  pas** : samedi 02/01 garde « ON NE VISITE PAS MOHÉLI », vérifié. Alternance
+  contrôlée sur 11 jeudis et 8 samedis jusqu'au 28/02 : aucune répétition.
+  L'affichage de `calendrier.py` distingue maintenant **« semaine ISO n »** et
+  **« quinzaine paire/impaire »** — les confondre est ce qui a caché le défaut.
+  Aucun autre fichier du dépôt ne déduit une parité d'un numéro ISO (vérifié).
+  📌 **Une alternance se compte, elle ne se déduit pas d'un numéro qui repart.**
+  ⚠️ `de_direction()` (30/12) **toujours pas éprouvé** : il faut un vent d'est
+  ou d'ouest, et l'alizé souffle du nord-est depuis.
+
 - **31/12/2026 (jeudi)** — midi : « TU N'ES QU'À UNE TRAVERSÉE. » à **12h07**
   (« Publier » 6 s), semaine ISO 53, impaire — conforme à la quinzaine. Cinq
   contrôles au niveau de référence : 15/15, 0 collision sur 15, famille 5,0/5

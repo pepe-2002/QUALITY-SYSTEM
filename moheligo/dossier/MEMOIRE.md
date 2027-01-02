@@ -376,6 +376,11 @@ recharger ce sujet ici, ce n'est pas du marketing.
   sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à
   signaler. Abonnés : **52** (27e jour de plateau).
   🔒 Service fermé : **114 jours**, toujours sans raison donnée.
+  🌊 **Soir : bulletin à 19h26** (« Publier » 5 s), prévision du **dimanche
+  3 janvier — mer PEU AGITÉE, houle 0,74 m, vent 19 km/h nord-est, période
+  7,6 s**. Cinquième soir de « peu agitée » d'affilée, et la houle redescend
+  (0,74 m contre 0,97 hier). Exécution n° 53324416060 (`event=push`), vérifié au
+  tableau de la page.
   ✅ **La correction de la quinzaine vérifiée sur le terrain** : `calendrier.py`
   annonce « semaine ISO 53, **quinzaine impaire** » et le samedi a bien sorti le
   visuel qu'il avait avant la retouche. Une correction de rotation qui ne

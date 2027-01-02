@@ -370,6 +370,18 @@ recharger ce sujet ici, ce n'est pas du marketing.
 
 ## 6. Journal des sessions
 
+- **02/01/2027 (samedi)** — midi : « ON NE VISITE PAS MOHÉLI. ON Y REVIENT. » à
+  **12h06** (« Publier » 6 s), exécution n° 53276100866 (`event=push`), lue au
+  tableau de la page. Cinq contrôles au niveau de référence : 15/15, 0 collision
+  sur 15, famille 5,0/5 sur 14, occupation 20,5 %, `controle.py` rien à
+  signaler. Abonnés : **52** (27e jour de plateau).
+  🔒 Service fermé : **114 jours**, toujours sans raison donnée.
+  ✅ **La correction de la quinzaine vérifiée sur le terrain** : `calendrier.py`
+  annonce « semaine ISO 53, **quinzaine impaire** » et le samedi a bien sorti le
+  visuel qu'il avait avant la retouche. Une correction de rotation qui ne
+  rebat pas la semaine en cours, c'est ce qui était visé — et ça se constate un
+  jour après, pas au moment du commit.
+
 - **01/01/2027 (vendredi — NOUVELLE ANNÉE)** — midi : « TU PARS. TU REVIENS. »
   à **12h06** (« Publier » 6 s), exécution n° 53117046767 (`event=push`), lue au
   tableau de la page. Cinq contrôles au niveau de référence : 15/15, 0 collision

@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-03",
+  "etat": "MER PEU AGITÉE",
+  "houle_m": 0.74,
+  "periode_s": 7.6,
+  "vent_kmh": 19,
+  "vent_direction": "nord-est",
+  "courbe_5h_13h": [
+    0.8,
+    0.78,
+    0.76,
+    0.74,
+    0.72,
+    0.72,
+    0.7,
+    0.7,
+    0.7
+  ],
+  "releve": "le 02/01 à 19h26",
+  "source": "Open-Meteo Marine + Forecast"
+}
